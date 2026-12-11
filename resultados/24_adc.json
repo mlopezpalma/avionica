@@ -1,0 +1,125 @@
+{
+ "trazabilidad": {
+  "filas": [
+   {
+    "id": "ADC-A-01",
+    "metodo": "prueba",
+    "codigo": [
+     "altitud"
+    ],
+    "pruebas": [
+     "prueba_altitud_tabla"
+    ],
+    "resultado": [
+     "pasa"
+    ]
+   },
+   {
+    "id": "ADC-A-02",
+    "metodo": "prueba",
+    "codigo": [
+     "cas"
+    ],
+    "pruebas": [
+     "prueba_cas_rango"
+    ],
+    "resultado": [
+     "pasa"
+    ]
+   },
+   {
+    "id": "ADC-A-03",
+    "metodo": "prueba",
+    "codigo": [
+     "mach",
+     "tas"
+    ],
+    "pruebas": [
+     "prueba_tas_altura"
+    ],
+    "resultado": [
+     "pasa"
+    ]
+   },
+   {
+    "id": "ADC-A-04",
+    "metodo": "prueba",
+    "codigo": [
+     "valido"
+    ],
+    "pruebas": [
+     "prueba_validez_limites"
+    ],
+    "resultado": [
+     "pasa"
+    ]
+   },
+   {
+    "id": "ADC-A-05",
+    "metodo": "prueba",
+    "codigo": [
+     "Monitor"
+    ],
+    "pruebas": [
+     "prueba_monitor_bloqueo",
+     "prueba_monitor_rafaga"
+    ],
+    "resultado": [
+     "pasa",
+     "pasa"
+    ]
+   },
+   {
+    "id": "ADC-A-06",
+    "metodo": "prueba",
+    "codigo": [
+     "variometro"
+    ],
+    "pruebas": [],
+    "resultado": []
+   },
+   {
+    "id": "ADC-A-07",
+    "metodo": "análisis",
+    "codigo": [],
+    "pruebas": [],
+    "resultado": []
+   }
+  ],
+  "req_sin_prueba": [
+   "ADC-A-06"
+  ],
+  "req_sin_codigo": [
+   "ADC-A-07"
+  ],
+  "pruebas_sin_req": [
+   "prueba_mach_bajo"
+  ],
+  "pruebas_req_desconocido": [],
+  "codigo_sin_req": [
+   "qc_de_mach",
+   "numero_reynolds_tubo"
+  ],
+  "fallos": []
+ },
+ "vuelos": {
+  "ninguno": {
+   "t_invalida": null,
+   "latencia": null,
+   "tas_max": 22.570947677135827,
+   "tas_100": 22.060556105012576
+  },
+  "drenaje": {
+   "t_invalida": 77.7,
+   "latencia": 7.700000000000003,
+   "tas_max": 22.561789166073517,
+   "tas_100": 1.6418660008182318
+  },
+  "total": {
+   "t_invalida": 94.46000000000001,
+   "latencia": 24.460000000000008,
+   "tas_max": 58.60503068434986,
+   "tas_100": 47.46857052831126
+  }
+ }
+}

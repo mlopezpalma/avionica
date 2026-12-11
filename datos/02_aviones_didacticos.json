@@ -1,0 +1,8 @@
+{
+ "descripcion": "Dos aviones INVENTADOS para los ejemplos del capítulo 2. Tienen el orden de magnitud de una avioneta de cuatro plazas y de un bimotor de pasillo único, pero no son los datos de ningún avión concreto.",
+ "avioneta": {"masa_kg": 1000, "S_m2": 16.2, "b_m": 11.0, "cuerda_m": 1.5,
+              "CD0": 0.032, "e": 0.75, "CLmax": 1.5, "potencia_util_W": 75000},
+ "reactor": {"masa_kg": 65000, "S_m2": 122.6, "b_m": 34.1, "cuerda_m": 4.2,
+             "CD0": 0.022, "e": 0.80, "CLmax": 1.4, "mach_crucero": 0.78,
+             "nivel_crucero_ft": 35000}
+}

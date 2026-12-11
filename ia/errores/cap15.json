@@ -1,0 +1,54 @@
+{
+ "capitulo": 15,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E15.1",
+   "nombre": "MC/DC = probar todas las combinaciones",
+   "sintoma": "Pedir 2ⁿ casos para una decisión de n condiciones",
+   "explicacion": "MC/DC de causa única se consigue con n + 1 casos como mínimo; la prueba exhaustiva crece como 2ⁿ y es inviable con muchas condiciones."
+  },
+  {
+   "id": "E15.2",
+   "nombre": "Cobertura de condición tomada por MC/DC",
+   "sintoma": "Cada condición ha sido verdadera y falsa, y se da MC/DC por cumplida",
+   "explicacion": "Hace falta además que cada condición cambie el resultado sola, con las demás fijas."
+  },
+  {
+   "id": "E15.3",
+   "nombre": "Escribir pruebas para la cobertura",
+   "sintoma": "Añadir un caso solo porque la herramienta marca una condición sin cubrir",
+   "explicacion": "DO-178C pide pruebas basadas en requisitos; un hueco de cobertura revela un requisito sin prueba, código muerto o un requisito que falta. Se analiza antes de añadir el caso."
+  },
+  {
+   "id": "E15.4",
+   "nombre": "Partición temporal = prioridad alta",
+   "sintoma": "Creer que la partición más crítica puede usar el procesador cuando quiera",
+   "explicacion": "En ARINC 653 cada partición solo corre en sus ventanas del plan; la criticidad se protege con el aislamiento, no con prioridad."
+  },
+  {
+   "id": "E15.5",
+   "nombre": "Olvidar el hueco del plan en la latencia",
+   "sintoma": "La respuesta de una partición es su tiempo de cálculo",
+   "explicacion": "Un trabajo que llega al final de una ventana espera el mayor hueco del plan antes de empezar."
+  },
+  {
+   "id": "E15.6",
+   "nombre": "Uso total menor que 100 % = plan posible",
+   "sintoma": "Dar por bueno un plan solo porque la suma de usos cabe",
+   "explicacion": "Cada partición necesita su presupuesto dentro de cada periodo; los cambios de partición también gastan tiempo."
+  },
+  {
+   "id": "E15.7",
+   "nombre": "Contadores sin análisis de desbordamiento",
+   "sintoma": "Un contador de tiempo encendido de 32 bits en centésimas de segundo",
+   "explicacion": "Desborda en unos 248 días si tiene signo; todo contador necesita su valor máximo y su ritmo analizados."
+  },
+  {
+   "id": "E15.8",
+   "nombre": "Herramienta sin cualificar",
+   "sintoma": "Usar la salida de una herramienta de cobertura o un generador de código como evidencia sin más",
+   "explicacion": "Si la herramienta sustituye una verificación o su salida va al avión, se cualifica según DO-330."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "parte": 4,
+ "titulo": "Arquitectura, buses y software (capítulos 13 a 16)",
+ "instrucciones": "Contesta sin calculadora ni IA: es para situarte, no para calificar. Unos 15 minutos.",
+ "umbrales": {
+  "refuerzo": [
+   0,
+   5
+  ],
+  "estandar": [
+   6,
+   8
+  ],
+  "ampliacion": [
+   9,
+   10
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "p4-01",
+   "tema": "binario",
+   "pregunta": "¿Cuánto vale el octal 203 en decimal?",
+   "opciones": [
+    "203",
+    "131",
+    "83",
+    "2003"
+   ],
+   "clave": 1,
+   "explicacion": "2·64 + 0·8 + 3 = 131."
+  },
+  {
+   "id": "p4-02",
+   "tema": "binario",
+   "pregunta": "En complemento a dos con 8 bits, ¿qué número es 11111110?",
+   "opciones": [
+    "254",
+    "−1",
+    "−2",
+    "−126"
+   ],
+   "clave": 2,
+   "explicacion": "Se invierte y se suma uno: 00000010, luego −2."
+  },
+  {
+   "id": "p4-03",
+   "tema": "paridad",
+   "pregunta": "Una palabra con paridad impar llega con dos bits cambiados. ¿Qué ve el receptor?",
+   "opciones": [
+    "Error de paridad",
+    "Nada: la paridad sigue siendo correcta",
+    "Dos errores",
+    "Depende de la etiqueta"
+   ],
+   "clave": 1,
+   "explicacion": "Dos cambios dejan igual la paridad: la paridad solo detecta un número impar de errores."
+  },
+  {
+   "id": "p4-04",
+   "tema": "unidades",
+   "pregunta": "Una trama de 1538 bytes a 100 Mbit/s tarda…",
+   "opciones": [
+    "15,4 µs",
+    "123 µs",
+    "1,23 ms",
+    "12,3 µs"
+   ],
+   "clave": 1,
+   "explicacion": "1538 · 8 / 10⁸ s ≈ 123 µs."
+  },
+  {
+   "id": "p4-05",
+   "tema": "colas",
+   "pregunta": "Llegan 3 tramas a la vez a una cola que sirve una cada 10 µs. ¿Cuánto espera la última antes de empezar a salir?",
+   "opciones": [
+    "0",
+    "10 µs",
+    "20 µs",
+    "30 µs"
+   ],
+   "clave": 2,
+   "explicacion": "Espera a que salgan las dos de delante."
+  },
+  {
+   "id": "p4-06",
+   "tema": "planificación",
+   "pregunta": "Tres tareas usan el 30 %, el 25 % y el 20 % del procesador. ¿Qué uso total tienen?",
+   "opciones": [
+    "25 %",
+    "75 %",
+    "100 %",
+    "No se puede saber"
+   ],
+   "clave": 1,
+   "explicacion": "Los usos se suman: 75 %."
+  },
+  {
+   "id": "p4-07",
+   "tema": "lógica",
+   "pregunta": "¿Cuántas combinaciones de verdad tiene una decisión con 4 condiciones booleanas?",
+   "opciones": [
+    "4",
+    "8",
+    "16",
+    "5"
+   ],
+   "clave": 2,
+   "explicacion": "2⁴ = 16."
+  },
+  {
+   "id": "p4-08",
+   "tema": "desbordamiento",
+   "pregunta": "Un contador con signo de 16 bits que suma 1 por segundo, ¿cuándo desborda?",
+   "opciones": [
+    "A los 65 536 s",
+    "A los 32 768 s",
+    "Nunca",
+    "A los 16 s"
+   ],
+   "clave": 1,
+   "explicacion": "El máximo positivo es 2¹⁵ − 1 = 32 767."
+  },
+  {
+   "id": "p4-09",
+   "tema": "física",
+   "pregunta": "Un equipo disipa 100 W y lo enfría aire que se calienta 10 K. Con cp ≈ 1 kJ/(kg·K), ¿qué caudal hace falta?",
+   "opciones": [
+    "0,01 kg/s",
+    "0,1 kg/s",
+    "1 kg/s",
+    "10 g/h"
+   ],
+   "clave": 0,
+   "explicacion": "ṁ = P/(cp ΔT) = 100/(1000·10) = 0,01 kg/s."
+  },
+  {
+   "id": "p4-10",
+   "tema": "electricidad",
+   "pregunta": "Un condensador de 1 mF cargado a 28 V guarda…",
+   "opciones": [
+    "0,39 J",
+    "28 mJ",
+    "14 J",
+    "0,78 J"
+   ],
+   "clave": 0,
+   "explicacion": "E = ½CV² = 0,5 · 10⁻³ · 784 ≈ 0,39 J."
+  }
+ ]
+}

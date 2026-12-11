@@ -1,0 +1,92 @@
+{
+ "parte": 5,
+ "titulo": "Cabina y control de vuelo (capítulos 17 a 20)",
+ "instrucciones": "Contesta sin calculadora ni IA: es para situarte, no para calificar. Unos 15 minutos.",
+ "umbrales": {
+  "refuerzo": [0, 5],
+  "estandar": [6, 8],
+  "ampliacion": [9, 10]
+ },
+ "preguntas": [
+  {
+   "id": "p5-01",
+   "tema": "geometría",
+   "pregunta": "Un objeto de 1 mm visto a 1 m subtiende, aproximadamente:",
+   "opciones": ["1 mrad", "1°", "1 minuto de arco", "0,1 mrad"],
+   "clave": 0,
+   "explicacion": "Ángulo pequeño: θ ≈ h/d = 10⁻³ rad = 1 mrad (unos 3,4 minutos de arco)."
+  },
+  {
+   "id": "p5-02",
+   "tema": "muestreo",
+   "pregunta": "Una señal se muestrea cada 20 ms y se usa la última muestra. ¿Qué retraso medio añade?",
+   "opciones": ["0 ms", "10 ms", "20 ms", "40 ms"],
+   "clave": 1,
+   "explicacion": "El dato tiene entre 0 y 20 ms de antigüedad: 10 ms de media."
+  },
+  {
+   "id": "p5-03",
+   "tema": "sistemas de segundo orden",
+   "pregunta": "Un sistema de segundo orden con amortiguamiento ζ = 0,1 responde a un escalón con:",
+   "opciones": ["sin sobrepaso", "sobrepaso grande y oscilación lenta en apagarse", "respuesta exponencial pura", "divergencia"],
+   "clave": 1,
+   "explicacion": "Con ζ pequeño, el sobrepaso es grande (exp(−πζ/√(1−ζ²)) ≈ 73 %) y la oscilación tarda en apagarse."
+  },
+  {
+   "id": "p5-04",
+   "tema": "estabilidad",
+   "pregunta": "Un polo real en s = +0,2 s⁻¹ significa:",
+   "opciones": ["una oscilación amortiguada", "un modo que se duplica cada ln2/0,2 ≈ 3,5 s", "un modo que se reduce a la mitad cada 3,5 s", "nada: solo importan los polos complejos"],
+   "clave": 1,
+   "explicacion": "e^(0,2t) se duplica cuando 0,2t = ln 2."
+  },
+  {
+   "id": "p5-05",
+   "tema": "control",
+   "pregunta": "¿Qué hace la acción integral de un PID?",
+   "opciones": ["amortigua", "anula el error estacionario ante perturbaciones constantes", "reduce el ruido", "acelera la respuesta sin efectos secundarios"],
+   "clave": 1,
+   "explicacion": "Acumula el error hasta que se anula; a cambio, añade fase y puede saturarse (windup)."
+  },
+  {
+   "id": "p5-06",
+   "tema": "energía",
+   "pregunta": "Un avión a 200 m/s sube 200 m sin cambiar el empuje ni la resistencia. Su velocidad baja, más o menos:",
+   "opciones": ["1 m/s", "10 m/s", "50 m/s", "nada"],
+   "clave": 1,
+   "explicacion": "Energía: V·ΔV ≈ g·Δh → ΔV ≈ 9,8 · 200 / 200 ≈ 10 m/s."
+  },
+  {
+   "id": "p5-07",
+   "tema": "probabilidad",
+   "pregunta": "Tres canales iguales; se usa el valor medio de los tres. ¿Cuántos canales tienen que fallar a la vez, en el mismo sentido, para que pase un dato falso?",
+   "opciones": ["uno", "dos", "tres", "ninguno"],
+   "clave": 1,
+   "explicacion": "El valor medio descarta un extremo: hacen falta dos canales malos del mismo lado."
+  },
+  {
+   "id": "p5-08",
+   "tema": "estadística",
+   "pregunta": "Un ruido gaussiano de desviación σ supera 3σ (por arriba) en una fracción de muestras de:",
+   "opciones": ["0,13 %", "5 %", "32 %", "10⁻⁹"],
+   "clave": 0,
+   "explicacion": "P(Z > 3) ≈ 0,0013: con miles de muestras por vuelo, un umbral de 3σ dispara falsas alarmas si no se exige persistencia."
+  },
+  {
+   "id": "p5-09",
+   "tema": "luz",
+   "pregunta": "Una pantalla brillante en una habitación oscura se lee mal al sol porque:",
+   "opciones": ["el sol apaga los píxeles", "la luz reflejada se suma al símbolo y al fondo y reduce el contraste", "el ojo deja de ver colores", "la pantalla se calienta"],
+   "clave": 1,
+   "explicacion": "CR = (Lon + Lr)/(Loff + Lr): si Lr es grande, el cociente tiende a 1."
+  },
+  {
+   "id": "p5-10",
+   "tema": "Python",
+   "pregunta": "Para integrar x' = f(x) con paso fijo y buena precisión, ¿qué método usarías?",
+   "opciones": ["Euler explícito con paso grande", "Runge-Kutta de orden 4", "sumar f(x) sin multiplicar por el paso", "derivar numéricamente"],
+   "clave": 1,
+   "explicacion": "RK4 da error local de orden h⁵ con cuatro evaluaciones por paso; es el que usa avionica/dinamica.py."
+  }
+ ]
+}

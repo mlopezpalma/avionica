@@ -1,0 +1,111 @@
+{
+ "fmea": [
+  {
+   "componente": "sonda pitot",
+   "modo": "obstrucción parcial (hielo, insectos)",
+   "lam": 1.4e-05,
+   "efecto": "dato erróneo",
+   "detectado": false
+  },
+  {
+   "componente": "sonda pitot",
+   "modo": "rotura o desconexión",
+   "lam": 6e-06,
+   "efecto": "pérdida del dato",
+   "detectado": true
+  },
+  {
+   "componente": "computador de datos de aire",
+   "modo": "pérdida total de la salida",
+   "lam": 7e-05,
+   "efecto": "pérdida del dato",
+   "detectado": true
+  },
+  {
+   "componente": "computador de datos de aire",
+   "modo": "salida congelada con validez",
+   "lam": 1e-05,
+   "efecto": "dato erróneo",
+   "detectado": false
+  },
+  {
+   "componente": "computador de datos de aire",
+   "modo": "error de escala del sensor de presión",
+   "lam": 5e-06,
+   "efecto": "dato erróneo",
+   "detectado": false
+  },
+  {
+   "componente": "computador de datos de aire",
+   "modo": "ruido detectado por la autoprueba",
+   "lam": 1.5e-05,
+   "efecto": "pérdida del dato",
+   "detectado": true
+  }
+ ],
+ "lam_canal": 2.9e-05,
+ "lam_perdida": 9.099999999999999e-05,
+ "cortes": [
+  [
+   "HIELO",
+   "MON"
+  ],
+  [
+   "C1",
+   "C2",
+   "MON"
+  ],
+  [
+   "C1",
+   "C3",
+   "MON"
+  ],
+  [
+   "C2",
+   "C3",
+   "MON"
+  ]
+ ],
+ "p_cortes": {
+  "HIELO+MON": 4.991676574302719e-10,
+  "C1+C2+MON": 8.39551388510028e-12,
+  "C1+C3+MON": 8.39551388510028e-12,
+  "C2+C3+MON": 8.39551388510028e-12
+ },
+ "p_vuelo": 5.24353220197091e-10,
+ "p_vuelo_aprox": 5.243541990855728e-10,
+ "p_hora": 2.621766100985455e-10,
+ "objetivo": 1e-09,
+ "cumple": true,
+ "importancia": {
+  "C1": {
+   "birnbaum": 2.894920254652718e-07,
+   "fussell_vesely": 0.03202230057370118
+  },
+  "C2": {
+   "birnbaum": 2.894920254652718e-07,
+   "fussell_vesely": 0.03202230057370118
+  },
+  "C3": {
+   "birnbaum": 2.894920254652718e-07,
+   "fussell_vesely": 0.03202230057370118
+  },
+  "HIELO": {
+   "birnbaum": 0.002495838511278389,
+   "fussell_vesely": 0.9519665491394481
+  },
+  "MON": {
+   "birnbaum": 2.1009100249729368e-07,
+   "fussell_vesely": 1.0
+  }
+ },
+ "q": {
+  "C1": 5.799831803254829e-05,
+  "C2": 5.799831803254829e-05,
+  "C3": 5.799831803254829e-05,
+  "HIELO": 1.999999800217367e-07,
+  "MON": 0.002495838536463957
+ },
+ "tau": 500,
+ "t_vuelo": 2.0
+}

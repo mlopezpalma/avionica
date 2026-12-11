@@ -1,0 +1,12 @@
+Tau;Tiempo hasta el máximo acercamiento: τ = −r/ṙ.;cap12
+Tau modificada;"τ = −(r² − DMOD²)/(r·ṙ); protege un radio DMOD con acercamientos lentos.";cap12
+TA y RA;Aviso de tránsito (20–48 s antes del CPA) y de resolución (15–35 s), según la altitud.;cap12
+¿Por qué no hay RA bajo 1000 ft?;Una orden de descender cerca del suelo sería más peligrosa que el tránsito.;cap12
+Respuesta supuesta al RA;5 s de retardo y 0,25 g hasta 1500 ft/min (2,5 s y 0,35 g en los RA posteriores).;cap12
+ALIM;Separación vertical que el RA intenta conseguir en el CPA (300 a 700 ft).;cap12
+Überlingen (2002);"RA coordinados; el Tu-154M siguió la orden del control de descender y chocó con el 757 que descendía por su RA.";cap12
+ACAS X;"Sustituye las reglas de tau por una política optimizada con probabilidades; DO-385A (Xa, Xo) y DO-386 (Xu).";cap12
+GPWS frente a TAWS;Reactivo con radioaltímetro frente a anticipado con GNSS y base de datos de terreno.;cap12
+Marshall y Palmer;"Z = 200·R¹·⁶, con Z en mm⁶/m³ y R en mm/h; empírica.";cap12
+Dispersión de Rayleigh;Eco ∝ D⁶: doblar el diámetro de la gota da 18 dB más.;cap12
+Factor F;"F = (dWx/dt)/g − w/V; peligroso si supera 0,1 de forma mantenida.";cap12

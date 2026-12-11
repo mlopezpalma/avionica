@@ -1,0 +1,54 @@
+{
+ "capitulo": 9,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E9.1",
+   "nombre": "Q y R al revés o en otras unidades",
+   "sintoma": "El filtro sigue al GNSS como si la inercial no existiera, o la ignora",
+   "explicacion": "R es la varianza de la medida (m²); Q, la del ruido del proceso en cada paso. Comprueba unidades y que Q crece con dt."
+  },
+  {
+   "id": "E9.2",
+   "nombre": "Q discreta igual a la densidad espectral",
+   "sintoma": "Mismo resultado al cambiar la frecuencia de la IMU sin tocar Q",
+   "explicacion": "Q discreta = q·dt (y potencias de dt en los demás términos): depende del paso."
+  },
+  {
+   "id": "E9.3",
+   "nombre": "Filtro demasiado confiado",
+   "sintoma": "La covarianza se encoge y el error real sale de la banda; NIS medio muy por encima de la dimensión de la medida",
+   "explicacion": "Sube Q o revisa el modelo: el NIS medio debe rondar dim(z)."
+  },
+  {
+   "id": "E9.4",
+   "nombre": "Olvidar el signo del sesgo",
+   "sintoma": "El sesgo estimado tiene el signo contrario y el error crece en el hueco",
+   "explicacion": "Si v' = a_medida − b, la transición tiene −dt en la columna del sesgo."
+  },
+  {
+   "id": "E9.5",
+   "nombre": "Creer que el filtro inventa precisión en el hueco",
+   "sintoma": "Esperar el mismo error dentro y fuera del hueco de GNSS",
+   "explicacion": "Sin medidas, el filtro solo predice: el error crece como ½·b_residual·t² y la covarianza lo dice."
+  },
+  {
+   "id": "E9.6",
+   "nombre": "RNAV y RNP como sinónimos",
+   "sintoma": "«RNP 1 es volar a 1 NM del eje»",
+   "explicacion": "RNP x exige TSE ≤ x NM el 95 % del tiempo de vuelo y vigilancia y alerta a bordo; RNAV x no exige alerta."
+  },
+  {
+   "id": "E9.7",
+   "nombre": "Sumar errores al 95 % linealmente",
+   "sintoma": "TSE = NSE + FTE",
+   "explicacion": "Si son independientes y gaussianos, se suman en cuadratura: TSE = √(NSE² + FTE² + PDE²)."
+  },
+  {
+   "id": "E9.8",
+   "nombre": "Fiarse del identificador de la base de datos",
+   "sintoma": "Elegir un punto por su letra o su nombre corto sin comprobar coordenadas",
+   "explicacion": "Los identificadores se repiten; el FMS ofrece varios candidatos. Verifica posición, distancia y rumbo antes de ejecutar (caso AA965)."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+Banda de VHF de voz aeronáutica;"117,975–137 MHz, en AM; canales de 25 o 8,33 kHz.";cap10
+Horizonte radioeléctrico;"d = √(2kRh) por cada antena; k = 4/3 con refracción normal.";cap10
+Pérdida en espacio libre;20·log₁₀(4πdf/c) dB.;cap10
+Ruido térmico;"kTB más la figura de ruido del receptor.";cap10
+¿Por qué 8,33 kHz?;Tres canales por cada uno de 25 kHz: 2280 en lugar de 760.;cap10
+Latido o heterodino;Pitido a la diferencia de portadoras cuando dos emisoras AM transmiten a la vez.;cap10
+Propagación en HF;"Rebote en la ionosfera; frecuencias más altas de día y más bajas de noche.";cap10
+SELCAL;Llamada selectiva: la radio avisa a la tripulación solo cuando se transmite su código de tonos.;cap10
+Altura geoestacionaria;Unos 35 786 km, de la tercera ley de Kepler con un día sidéreo.;cap10
+ACARS por VHF;Mensajes de texto avión-compañía a 2400 bit/s.;cap10
+VDL modo 2;"31,5 kbit/s brutos con D8PSK en un canal de 25 kHz; lleva ACARS y CPDLC.";cap10
+CPDLC en Europa;Obligatorio para IFR por encima de FL285 desde el 5-2-2020 (hoy en el Reglamento 2023/1770).;cap10

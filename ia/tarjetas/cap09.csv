@@ -1,0 +1,13 @@
+¿Por qué se combinan INS y GNSS?;"La inercial es suave y rápida pero deriva; el GNSS es ruidoso pero no deriva. Se complementan.";cap09
+Error de posición por un sesgo de acelerómetro b;½·b·t²: crece con el cuadrado del tiempo.;cap09
+Periodo de Schuler;2π·√(R/g) ≈ 84,5 min con el radio ecuatorial del WGS 84: acota la deriva horizontal de una inercial real a largo plazo.;cap09
+Los dos pasos del filtro de Kalman;Predicción (x = F·x, P = F·P·Fᵀ + Q) y corrección con la medida (ganancia K = P·Hᵀ·S⁻¹).;cap09
+Ganancia de Kalman escalar;K = σp² / (σp² + σm²): pesa la medida según lo que se fía de ella frente a la predicción.;cap09
+¿Qué es el NIS y para qué sirve?;"νᵀS⁻¹ν, la innovación normalizada; su media debe valer la dimensión de la medida si el filtro es consistente.";cap09
+Acoplamiento débil frente a fuerte;Débil: el GNSS entra como posición y velocidad. Fuerte: entran las pseudodistancias de cada satélite.;cap09
+RNAV frente a RNP;"Ambas son navegación de área; RNP exige además vigilancia de prestaciones y alerta a bordo.";cap09
+Significado de RNP 1;Error total lateral dentro de ±1 NM al menos el 95 % del tiempo de vuelo, con alerta a bordo.;cap09
+Error total del sistema (TSE);Suma cuadrática del error de navegación (NSE), del de pilotaje (FTE) y del de definición de la trayectoria (PDE).;cap09
+Funciones del FMS;Base de datos de navegación, plan de vuelo, posición, guiado lateral y vertical, y actuaciones.;cap09
+Ciclo AIRAC;Fechas comunes cada 28 días para cambiar la información aeronáutica y las bases de datos de navegación.;cap09
+Giro fly-by;El avión empieza a girar una distancia de anticipación R·tan(Δψ/2) antes del punto y no lo sobrevuela.;cap09

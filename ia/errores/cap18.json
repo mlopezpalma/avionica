@@ -1,0 +1,48 @@
+{
+ "capitulo": 18,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E18.1",
+   "nombre": "Signo del timón de profundidad",
+   "sintoma": "La ley «estabiliza» y el avión diverge en segundos",
+   "explicacion": "Con el convenio del libro, timón positivo baja el morro (Cmδe < 0). Una realimentación de alfa o de q con el signo cambiado añade inestabilidad en lugar de quitarla."
+  },
+  {
+   "id": "E18.2",
+   "nombre": "Confundir margen estático con estabilidad del lazo",
+   "sintoma": "«El avión es inestable, luego no se puede certificar»",
+   "explicacion": "El margen estático habla del avión con mandos fijos. Con una ley de mando, lo que cuenta son los polos del lazo cerrado y su integridad: la ley pasa a ser crítica para el vuelo."
+  },
+  {
+   "id": "E18.3",
+   "nombre": "Olvidar el límite de velocidad del actuador",
+   "sintoma": "La simulación lineal es estable y el ensayo con el actuador real oscila",
+   "explicacion": "Un actuador satura en velocidad desde ω = R/A; la saturación añade retraso de fase y puede producir una oscilación inducida por el piloto o perder un avión inestable."
+  },
+  {
+   "id": "E18.4",
+   "nombre": "Promediar canales para «suavizar»",
+   "sintoma": "Un pico de un sensor dispara una protección",
+   "explicacion": "El promedio arrastra una fracción del error de un canal loco; la selección del valor medio lo deja fuera. Con dos canales no se sabe cuál miente sin un tercero o un monitor."
+  },
+  {
+   "id": "E18.5",
+   "nombre": "Suponer que más canales iguales arreglan un sensor",
+   "sintoma": "Tres computadores idénticos leen el mismo sensor de ángulo de ataque",
+   "explicacion": "La redundancia de computadores no protege si todos dependen del mismo dato: es causa común. Hace falta redundancia y disimilitud en la fuente."
+  },
+  {
+   "id": "E18.6",
+   "nombre": "Tomar el modelo lineal por el avión",
+   "sintoma": "La protección de alfa «evita la pérdida» porque el CL del modelo sigue creciendo",
+   "explicacion": "El modelo del libro es lineal y no entra en pérdida; la protección se prueba contra un modelo con pérdida y contra el avión en ensayos."
+  },
+  {
+   "id": "E18.7",
+   "nombre": "Leyes y protecciones citadas como hechos de un avión concreto",
+   "sintoma": "Ángulos de protección o ganancias «del A320» en un informe",
+   "explicacion": "Los números del laboratorio son hipotéticos. Las leyes de un avión real están en su documentación de operación, no en este libro."
+  }
+ ]
+}

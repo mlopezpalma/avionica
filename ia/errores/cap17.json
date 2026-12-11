@@ -1,0 +1,54 @@
+{
+ "capitulo": 17,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E17.1",
+   "nombre": "Confundir el tamaño con el ángulo visual",
+   "sintoma": "«Las cifras miden 3 mm, así que se leen bien», sin decir a qué distancia",
+   "explicacion": "Lo que ve el ojo es el ángulo θ = 2·atan(h/2d): la misma cifra es legible a 60 cm y no a 1 m."
+  },
+  {
+   "id": "E17.2",
+   "nombre": "Contraste medido a oscuras",
+   "sintoma": "Se da como contraste de la pantalla el de la hoja de datos (cientos a uno) y se usa con sol",
+   "explicacion": "La luz ambiente reflejada, Lr = ρE/π, se suma al símbolo y al fondo; con 10⁵ lux el contraste cae a pocas unidades."
+  },
+  {
+   "id": "E17.3",
+   "nombre": "Sumar periodos de muestreo como retardos medios completos, o ignorarlos",
+   "sintoma": "Latencia media igual a la del peor caso, o latencia que solo cuenta el cálculo",
+   "explicacion": "Una etapa muestreada con periodo T retrasa entre 0 y T: T/2 de media y T en el peor caso."
+  },
+  {
+   "id": "E17.4",
+   "nombre": "Presentar la velocidad verdadera en la cinta",
+   "sintoma": "El PFD del laboratorio marca más de 400 kt en crucero alto",
+   "explicacion": "La cinta presenta la velocidad calibrada (o indicada), que es la que fija la sustentación y los límites estructurales; la verdadera va en el ND."
+  },
+  {
+   "id": "E17.5",
+   "nombre": "Girar el horizonte en el sentido equivocado",
+   "sintoma": "Con alabeo a la derecha, el horizonte del prototipo baja por la derecha",
+   "explicacion": "El símbolo del avión está fijo y el mundo gira: alabeo a la derecha hace girar el horizonte en sentido antihorario (sube por la derecha)."
+  },
+  {
+   "id": "E17.6",
+   "nombre": "Creer que el HUD no tiene paralaje porque es transparente",
+   "sintoma": "Símbolos conformes que se separan de la pista al mover la cabeza",
+   "explicacion": "Solo si la imagen está colimada (a distancia óptica infinita) el error θ ≈ Δ·|1/d_img − 1/d_obj| se anula para objetos lejanos."
+  },
+  {
+   "id": "E17.7",
+   "nombre": "Usar rojo o ámbar como decoración",
+   "sintoma": "Cifras normales en ámbar o fondos rojos en un prototipo",
+   "explicacion": "CS 25.1322 limita el uso del rojo y del ámbar a las alertas (rojo, avisos; ámbar, precauciones); usarlos para otra cosa gasta su significado."
+  },
+  {
+   "id": "E17.8",
+   "nombre": "Una misma cifra para dos magnitudes",
+   "sintoma": "Un selector que muestra «-33» tanto para −3300 ft/min como para −3,3°",
+   "explicacion": "Es la ambigüedad que el informe de Air Inter 148 señaló como hipótesis; el remedio es una presentación sin ambigüedad (unidades, cifras y modo a la vista)."
+  }
+ ]
+}

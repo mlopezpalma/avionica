@@ -1,0 +1,60 @@
+{
+ "capitulo": 20,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E20.1",
+   "nombre": "Umbral sin persistencia",
+   "sintoma": "Cientos de excedencias por hora en vuelos normales",
+   "explicacion": "El ruido cruza el umbral muestra a muestra; exige k muestras seguidas (persistencia) y comprueba la tasa de falsas alarmas con fs·3600·qᵏ."
+  },
+  {
+   "id": "E20.2",
+   "nombre": "Persistencia más larga que el suceso",
+   "sintoma": "Un suceso real de 1 s no aparece nunca",
+   "explicacion": "Un suceso de duración d deja d·fs o d·fs + 1 muestras; si la regla pide más, no se detecta. La persistencia se elige con la duración del suceso que interesa."
+  },
+  {
+   "id": "E20.3",
+   "nombre": "Creer que el registro guarda el pico",
+   "sintoma": "«La toma fue de 1,45 g» porque es lo que dice el registro a 8 Hz",
+   "explicacion": "Un golpe de 0,24 s muestreado a 8 Hz puede perder casi un tercio del pico. Para sucesos cortos, más frecuencia o un detector de pico en el equipo."
+  },
+  {
+   "id": "E20.4",
+   "nombre": "Aplicar la regla fuera de su fase de vuelo",
+   "sintoma": "«Velocidad baja» durante la carrera de aterrizaje",
+   "explicacion": "Cada regla lleva su máscara (en el aire, bajo 1000 ft…). Sin ella, el algoritmo marca como excedencia lo que es normal."
+  },
+  {
+   "id": "E20.5",
+   "nombre": "Confundir MTBUR con MTBF",
+   "sintoma": "Usar las retiradas para estimar la fiabilidad del equipo",
+   "explicacion": "MTBUR cuenta todas las retiradas; MTBF, solo los fallos confirmados. La diferencia es el «no fault found», que cuesta dinero y no mejora nada."
+  },
+  {
+   "id": "E20.6",
+   "nombre": "Extrapolar una tendencia sin incertidumbre",
+   "sintoma": "«El motor llegará al límite en el ciclo 4213»",
+   "explicacion": "Da el cruce con su banda (± 2s/|pendiente|) y revisa la recta con cada dato nuevo; una tendencia no es una ley física."
+  },
+  {
+   "id": "E20.7",
+   "nombre": "Ruido independiente por defecto",
+   "sintoma": "Tasas de falsas alarmas de 10⁻²⁹ por hora",
+   "explicacion": "La fórmula qᵏ supone muestras independientes; el ruido real está correlacionado y la tasa real es mucho mayor. Valídala con vuelos reales."
+  },
+  {
+   "id": "E20.8",
+   "nombre": "Usar el FDM para sancionar",
+   "sintoma": "El programa identifica a la tripulación de cada excedencia",
+   "explicacion": "El seguimiento de datos de vuelo de un operador europeo debe ser no punitivo y proteger la identidad; sin confianza, la gente deja de informar."
+  },
+  {
+   "id": "E20.9",
+   "nombre": "Versiones de normas de registradores",
+   "sintoma": "Citar ED-112 o ED-112A como vigentes sin matiz",
+   "explicacion": "La vigente es ED-112B; EASA sigue aceptando la ED-112A en Air Ops. Compruébalo en la tabla de fuentes."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+¿Cuánto valen T₀, p₀ y ρ₀ en la ISA?;288,15 K (15 °C), 101 325 Pa y 1,225 kg/m³.;cap02
+¿Cómo varía la temperatura en la troposfera ISA?;"Baja 6,5 K por km hasta 11 km; de 11 a 20 km es constante, 216,65 K.";cap02
+Altitud de presión;"La altitud ISA cuya presión estándar es la presión estática medida; es la que muestra el altímetro con 1013,25 hPa.";cap02
+Altitud de densidad;"La altitud ISA que tiene la densidad real del aire; manda en las actuaciones (despegue, subida).";cap02
+Sustentación;"L = ½ρV²·S·CL; en vuelo nivelado L = n·m·g.";cap02
+Polar parabólica;CD = CD0 + k·CL², con k = 1/(π·e·A) y A = b²/S.;cap02
+Finesa máxima;(L/D)max = 1/(2√(CD0·k)), con CL = √(CD0/k): resistencia inducida igual a la parásita.;cap02
+Factor de carga en viraje nivelado;"n = 1/cos φ; la velocidad de pérdida crece como √n.";cap02
+Ejes del cuerpo;"x hacia el morro, y hacia el ala derecha, z hacia abajo; p, q, r son las velocidades angulares de alabeo, cabeceo y guiñada.";cap02
+Ángulos de Euler;Guiñada ψ, cabeceo θ y alabeo φ, en ese orden, del eje tierra al eje cuerpo.;cap02
+Fugoide;"Modo longitudinal lento: intercambio de velocidad y altura con α casi constante; T ≈ π√2·V/g, poco amortiguado.";cap02
+Periodo corto;"Modo longitudinal rápido en α y q, a velocidad casi constante; muy amortiguado en un avión estable.";cap02
+Balanceo holandés;Modo lateral-direccional oscilatorio de guiñada y alabeo acoplados, con periodo de pocos segundos.;cap02
+Modo espiral;"Modo lateral lento, no oscilatorio; si es inestable, el avión aumenta poco a poco el alabeo y la guiñada.";cap02
+Margen estático;"Distancia del centro de gravedad por delante del punto neutro, en fracción de cuerda; positivo = estable en cabeceo.";cap02

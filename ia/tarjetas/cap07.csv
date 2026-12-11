@@ -1,0 +1,14 @@
+¿En qué banda trabaja el VOR?;108,0–117,95 MHz (VHF), en visión directa.;cap07
+¿Cómo codifica el VOR el azimut?;Como el desfase entre dos señales de 30 Hz: una referencia en FM sobre una subportadora de 9960 Hz y una variable en AM.;cap07
+¿Qué mide el DME?;La distancia oblicua, a partir del tiempo de ida y vuelta de pares de impulsos, menos un retardo fijo de 50 µs (canal X).;cap07
+¿Cuántos µs de ida y vuelta son una milla náutica?;Unos 12,36 µs.;cap07
+Banda del DME;960–1215 MHz (UHF).;cap07
+NDB;"Radiofaro no direccional en LF/MF (190–1750 kHz según el Anexo 10); el ADF del avión da la marcación relativa.";cap07
+Localizador del ILS;"108,10–111,95 MHz; tonos de 90 Hz (izquierda) y 150 Hz (derecha); la DDM da el desvío; unos 210 m de anchura total en el umbral.";cap07
+Senda de planeo del ILS;"329,15–335,00 MHz; normalmente 3°; 0,0875 DDM a 0,12·θ de la senda.";cap07
+DDM;Diferencia de profundidades de modulación entre los tonos de 90 y 150 Hz: cero en el eje.;cap07
+CAT I;Altura de decisión no inferior a 60 m (200 ft) y visibilidad de 800 m o RVR de 550 m o más.;cap07
+CAT II;Altura de decisión entre 30 m (100 ft) y 60 m (200 ft) y RVR de 300 m o más.;cap07
+GBAS;"Estación de tierra que difunde por VHF correcciones diferenciales de GNSS, integridad y datos de la aproximación; permite aproximaciones GLS.";cap07
+Radio horizonte en VHF;√(2kRh) por cada extremo, con k ≈ 4/3: unas 1,23·√(h en ft) millas náuticas.;cap07
+Error de un VOR por multitrayecto;Un reflejo de amplitud relativa a desplaza el azimut hasta asin(a), según el radial.;cap07

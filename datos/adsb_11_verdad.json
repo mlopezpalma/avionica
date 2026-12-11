@@ -1,0 +1,16 @@
+{
+ "descripcion": "Datos INVENTADOS para el laboratorio 11: cuatro aviones ficticios en vuelo rectilíneo cerca de un receptor imaginario. Las direcciones OACI y los indicativos son inventados y no corresponden a ningún avión. Genera datos/adsb_11_sintetico.txt con: python laboratorios/11_adsb.py --regenerar",
+ "receptor": {"lat": 41.40, "lon": 2.15},
+ "duracion_s": 120,
+ "fraccion_erronea": 0.05,
+ "aviones": [
+  {"icao": "3C5A01", "indicativo": "DEMO101", "lat0": 41.10, "lon0": 1.70,
+   "alt0_ft": 36000, "ve_kt": 300, "vn_kt": 330, "vs_fpm": 0},
+  {"icao": "3C5A02", "indicativo": "DEMO202", "lat0": 41.75, "lon0": 2.55,
+   "alt0_ft": 24000, "ve_kt": -250, "vn_kt": -180, "vs_fpm": -1500},
+  {"icao": "3C5A03", "indicativo": "LIBRO21", "lat0": 41.30, "lon0": 2.40,
+   "alt0_ft": 8000, "ve_kt": 0, "vn_kt": 260, "vs_fpm": 2000},
+  {"icao": "3C5A04", "indicativo": "TEST404", "lat0": 41.60, "lon0": 1.80,
+   "alt0_ft": 15000, "ve_kt": 200, "vn_kt": -60, "vs_fpm": 0}
+ ]
+}

@@ -1,0 +1,14 @@
+¿Qué mide un giróscopo láser en anillo?;La diferencia de frecuencia entre dos haces que recorren el anillo en sentidos opuestos (efecto Sagnac): Δf = 4AΩ/(λL).;cap06
+¿Qué mide un giróscopo de fibra óptica?;El desfase entre dos haces que recorren una bobina de fibra en sentidos opuestos: Δφ = 2πLDΩ/(λc).;cap06
+Fuerza específica;Lo que mide un acelerómetro: aceleración menos gravedad. En reposo marca g hacia arriba.;cap06
+Mecanización strapdown;"Los sensores van fijos al avión; el ordenador integra los giróscopos para la actitud y gira las aceleraciones a ejes de navegación.";cap06
+Periodo de Schuler;2π·√(R/g), unos 84 min: el periodo con que oscilan los errores horizontales de una inercial.;cap06
+Error por sesgo de acelerómetro con Schuler;Oscila y queda acotado en 2b/ωs² (unos 1,3 km por cada 100 µg).;cap06
+Error por deriva de giróscopo;Crece como R·ε·t: unos 0,6 NM/h por cada 0,01 °/h.;cap06
+Requisito de deriva de una INS de transporte (14 CFR 121 ap. G);No más de 2 NM/h de error circular en el 95 % de los vuelos de hasta 10 h.;cap06
+Nivelación;"Alabeo y cabeceo a partir de la gravedad medida en reposo; el sesgo del acelerómetro b deja un error b/g.";cap06
+Giro-compás (alineamiento en rumbo);"El rumbo sale de la componente horizontal de la rotación terrestre Ω·cos φ; el error es ε/(Ω·cos φ).";cap06
+¿Por qué no se alinea en rumbo una inercial cerca del polo?;Porque Ω·cos φ tiende a cero y el error ε/(Ω·cos φ) crece sin límite.;cap06
+AHRS;Sistema de referencia de actitud y rumbo: da actitud y rumbo, no posición. Su norma de prestaciones es RTCA DO-334 (2012).;cap06
+Filtro complementario;Giróscopo en alta frecuencia y acelerómetro en baja: θ = α(θ + q·dt) + (1 − α)θacel.;cap06
+¿Qué falló en el Boeing 777 9M-MRG en 2005?;"Un acelerómetro de la ADIRU dio valores erróneos que el software usó; el avión hizo un cabeceo no ordenado (ATSB, 2007).";cap06

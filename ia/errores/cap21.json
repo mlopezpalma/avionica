@@ -1,0 +1,54 @@
+{
+ "capitulo": 21,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E21.1",
+   "nombre": "Clasificar el dron por su masa y no por la operación",
+   "sintoma": "Decir que un dron de 20 kg está «en la categoría abierta» sin mirar dónde y cómo vuela",
+   "explicacion": "El Reglamento (UE) 2019/947 clasifica la operación por su riesgo: la misma aeronave puede volar en la categoría abierta, en la específica o en la certificada."
+  },
+  {
+   "id": "E21.2",
+   "nombre": "Potencia de estacionario sin la densidad",
+   "sintoma": "Autonomía igual a nivel del mar que a 2000 m en un día caluroso",
+   "explicacion": "P = T^(3/2)/√(2ρA)/FM: la potencia crece como 1/√ρ; con menos densidad hay menos autonomía."
+  },
+  {
+   "id": "E21.3",
+   "nombre": "Olvidar la figura de mérito y el rendimiento eléctrico",
+   "sintoma": "Autonomía calculada con la potencia ideal, casi el doble de la real",
+   "explicacion": "La potencia ideal es la de un disco perfecto; las hélices reales (FM ≈ 0,6–0,7) y el motor con su variador (≈ 0,85) gastan más."
+  },
+  {
+   "id": "E21.4",
+   "nombre": "Contar la cabecera de MAVLink 1 en MAVLink 2",
+   "sintoma": "Tramas de 8 bytes de sobrecarga en lugar de 12",
+   "explicacion": "MAVLink 2 tiene 10 bytes de cabecera (con el 0xFD) y 2 de suma; con firma, 13 más."
+  },
+  {
+   "id": "E21.5",
+   "nombre": "Ignorar el CRC_EXTRA",
+   "sintoma": "La estación descarta todas las tramas de un mensaje propio, o una herramienta casera acepta tramas de otra versión",
+   "explicacion": "La suma acumula un byte que resume la definición del mensaje; emisor y receptor deben compilar la misma definición."
+  },
+  {
+   "id": "E21.6",
+   "nombre": "Confundir ver y evitar con detectar y evitar",
+   "sintoma": "Suponer que un piloto verá un dron de medio metro a 2 km",
+   "explicacion": "A 2 km un objeto de 0,5 m subtiende menos de un minuto de arco; hay que detectar con sensores o con cooperación (ADS-B, identificación a distancia, U-space)."
+  },
+  {
+   "id": "E21.7",
+   "nombre": "Distancia de máximo acercamiento con posiciones absolutas",
+   "sintoma": "t_cpa negativo o sin sentido",
+   "explicacion": "Usa posición y velocidad relativas del intruso respecto al dron: t = −(r·v)/|v|²."
+  },
+  {
+   "id": "E21.8",
+   "nombre": "Salvaguarda sin persistencia",
+   "sintoma": "El dron vuelve a casa con cada corte de enlace de una décima de segundo",
+   "explicacion": "Las salvaguardas confirman la pérdida durante un tiempo (5 s en el laboratorio) para no reaccionar a cortes breves."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+¿Qué mide un receptor GNSS?;Pseudodistancias: c por el tiempo de vuelo de la señal, con el error del reloj del receptor incluido.;cap08
+¿Por qué hacen falta cuatro satélites?;Tres coordenadas y el sesgo del reloj del receptor.;cap08
+Frecuencia de GPS L1 y potencia mínima en el suelo;"1575,42 MHz; −158,5 dBW (IS-GPS-200).";cap08
+¿Qué es el DOP?;Factor geométrico adimensional que multiplica el error de cada pseudodistancia para dar el error de posición.;cap08
+Las cuatro prestaciones de la OACI para la navegación;Precisión, integridad, continuidad y disponibilidad.;cap08
+¿Qué es el nivel de protección (HPL, VPL)?;Cota del error de posición que el receptor calcula en cada instante y que solo se supera con una probabilidad muy pequeña.;cap08
+¿Qué es el límite de alerta?;El mayor error que tolera la operación (LPV-200: 40 m horizontal y 35 m vertical). Si PL > AL, la operación no está disponible.;cap08
+RAIM;Vigilancia autónoma de la integridad en el receptor con medidas redundantes: 5 satélites para detectar, 6 para excluir.;cap08
+SBAS y EGNOS;"Aumentación por satélites geoestacionarios con correcciones e integridad; el servicio de EGNOS para la vida humana, desde el 2 de marzo de 2011.";cap08
+GBAS;"Aumentación desde una estación en tierra del aeropuerto, por VHF; aproximaciones de precisión.";cap08
+Inhibición frente a suplantación;"Inhibir (jamming) tapa la señal con ruido; suplantar (spoofing) emite señales falsas que el receptor cree buenas.";cap08
+¿Por qué la señal GNSS es tan fácil de tapar?;"Llega 17 dB por debajo del ruido térmico; solo la ganancia de la correlación la saca a flote.";cap08
+Frase NMEA GGA;Hora, latitud, longitud, calidad del fijo, satélites, HDOP, altitud sobre el nivel del mar y ondulación del geoide, con suma de control.;cap08

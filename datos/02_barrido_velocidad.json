@@ -1,0 +1,26 @@
+{
+ "descripcion": "Fugoide de la c172p de JSBSim 1.3.3 a 4000 ft y tres velocidades; generado con --grabar",
+ "filas": [
+  {
+   "vc_kts": 80,
+   "vt_m_s": 43.6587459422949,
+   "periodo": 22.375,
+   "zeta": 0.07827146499481165,
+   "lanchester": 19.779506503078302
+  },
+  {
+   "vc_kts": 100,
+   "vt_m_s": 54.56468781337326,
+   "periodo": 26.099999999999998,
+   "zeta": 0.10964213344215674,
+   "lanchester": 24.720421398946
+  },
+  {
+   "vc_kts": 120,
+   "vt_m_s": 65.46488186018168,
+   "periodo": 29.450000000000003,
+   "zeta": 0.1417595090715067,
+   "lanchester": 29.658732254659267
+  }
+ ]
+}

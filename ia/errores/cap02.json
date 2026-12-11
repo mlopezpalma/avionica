@@ -1,0 +1,60 @@
+{
+ "capitulo": 2,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E2.1",
+   "nombre": "Extender la troposfera por encima de 11 km",
+   "sintoma": "La temperatura sigue bajando 6,5 K/km a 15 km y la presión sale baja",
+   "explicacion": "Entre 11 y 20 km la ISA es isoterma (216,65 K) y la presión cae de forma exponencial, no potencial."
+  },
+  {
+   "id": "E2.2",
+   "nombre": "Grados Celsius en la ecuación de estado",
+   "sintoma": "Densidades absurdas (decenas de kg/m³) o negativas",
+   "explicacion": "p = ρRT exige temperatura absoluta en kelvin."
+  },
+  {
+   "id": "E2.3",
+   "nombre": "Confundir altitud de presión, de densidad y geométrica",
+   "sintoma": "Se da la altitud del altímetro como altitud de densidad en un día caluroso",
+   "explicacion": "La altitud de presión solo depende de p; la de densidad, de ρ (y por tanto de T); la geométrica es la distancia al nivel del mar."
+  },
+  {
+   "id": "E2.4",
+   "nombre": "Pies, nudos y metros mezclados",
+   "sintoma": "Velocidad de pérdida de 300 m/s o FL350 a 350 m",
+   "explicacion": "FL350 son 35 000 ft = 10 668 m; 1 kt = 1852/3600 m/s. Pasa todo a SI antes de calcular."
+  },
+  {
+   "id": "E2.5",
+   "nombre": "Sustentación con la velocidad indicada a gran altitud",
+   "sintoma": "Se usa la IAS con la densidad local en ½ρV²",
+   "explicacion": "½ρV² se calcula con la velocidad verdadera y la densidad local, o con la equivalente y ρ₀; no se mezclan."
+  },
+  {
+   "id": "E2.6",
+   "nombre": "El viraje no cambia la pérdida",
+   "sintoma": "Se da la misma velocidad de pérdida con 60° de alabeo",
+   "explicacion": "En viraje nivelado n = 1/cos φ y Vs crece como √n: a 60° de alabeo, n = 2 y Vs se multiplica por √2."
+  },
+  {
+   "id": "E2.7",
+   "nombre": "Tomar la fugoide por un fallo del sensor",
+   "sintoma": "Oscilaciones de velocidad y altitud de decenas de segundos se atribuyen al ADC",
+   "explicacion": "Es un modo propio del avión: intercambio de energía cinética y potencial con periodo de unos π√2·V/g."
+  },
+  {
+   "id": "E2.8",
+   "nombre": "Muestrear por debajo del modo",
+   "sintoma": "Un registro a 1 Hz no muestra el periodo corto o el balanceo holandés",
+   "explicacion": "Hacen falta varias muestras por periodo (en el libro, unas 20): decenas de Hz para el periodo corto."
+  },
+  {
+   "id": "E2.9",
+   "nombre": "Fórmulas de Lanchester como exactas",
+   "sintoma": "Se espera que la simulación dé exactamente π√2·V/g",
+   "explicacion": "Lanchester supone α y empuje constantes y sin compresibilidad; en la c172p el periodo medido difiere hasta un 12 %."
+  }
+ ]
+}

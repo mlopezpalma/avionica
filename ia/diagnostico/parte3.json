@@ -1,0 +1,151 @@
+{
+ "parte": 3,
+ "titulo": "Comunicaciones y vigilancia (capítulos 10 a 12)",
+ "instrucciones": "Contesta sin calculadora ni IA: es para situarte, no para calificar. Unos 15 minutos.",
+ "umbrales": {
+  "refuerzo": [
+   0,
+   5
+  ],
+  "estandar": [
+   6,
+   8
+  ],
+  "ampliacion": [
+   9,
+   10
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "p3-01",
+   "tema": "decibelios",
+   "pregunta": "Una señal pasa de 1 mW a 100 mW. ¿Cuántos dB ha subido?",
+   "opciones": [
+    "2 dB",
+    "20 dB",
+    "10 dB",
+    "100 dB"
+   ],
+   "clave": 1,
+   "explicacion": "10·log₁₀(100) = 20 dB."
+  },
+  {
+   "id": "p3-02",
+   "tema": "decibelios",
+   "pregunta": "¿A cuántos dBm equivalen 10 W?",
+   "opciones": [
+    "40 dBm",
+    "10 dBm",
+    "100 dBm",
+    "30 dBm"
+   ],
+   "clave": 0,
+   "explicacion": "10 W = 10 000 mW; 10·log₁₀(10 000) = 40 dBm."
+  },
+  {
+   "id": "p3-03",
+   "tema": "ondas",
+   "pregunta": "¿Cuánto mide la longitud de onda de una señal de 1090 MHz?",
+   "opciones": [
+    "unos 2,7 m",
+    "unos 1,09 m",
+    "unos 2,7 cm",
+    "unos 27 cm"
+   ],
+   "clave": 3,
+   "explicacion": "λ = c/f = 3·10⁸/1,09·10⁹ ≈ 0,275 m."
+  },
+  {
+   "id": "p3-04",
+   "tema": "propagación",
+   "pregunta": "Si la distancia se duplica, la potencia recibida en espacio libre…",
+   "opciones": [
+    "cae a la mitad en dB",
+    "cae 6 dB",
+    "cae 3 dB",
+    "no cambia"
+   ],
+   "clave": 1,
+   "explicacion": "Ley del inverso del cuadrado: un factor 4, 10·log₁₀(4) ≈ 6 dB."
+  },
+  {
+   "id": "p3-05",
+   "tema": "modulación",
+   "pregunta": "En modulación de amplitud, la información va en…",
+   "opciones": [
+    "la envolvente de la portadora",
+    "el ancho de banda",
+    "la frecuencia de la portadora",
+    "la fase de la portadora"
+   ],
+   "clave": 0,
+   "explicacion": "AM varía la amplitud; un detector de envolvente la recupera."
+  },
+  {
+   "id": "p3-06",
+   "tema": "geometría",
+   "pregunta": "La distancia al horizonte desde una altura h sobre una esfera de radio R (h ≪ R) es aproximadamente…",
+   "opciones": [
+    "R·h",
+    "√(2Rh)",
+    "2Rh",
+    "√(R/h)"
+   ],
+   "clave": 1,
+   "explicacion": "Por Pitágoras: (R + h)² = R² + d², y si h ≪ R, d ≈ √(2Rh)."
+  },
+  {
+   "id": "p3-07",
+   "tema": "binario",
+   "pregunta": "¿Cuántas direcciones distintas caben en 24 bits?",
+   "opciones": [
+    "24 000 000",
+    "16 777 216",
+    "4096",
+    "65 536"
+   ],
+   "clave": 1,
+   "explicacion": "2²⁴ = 16 777 216."
+  },
+  {
+   "id": "p3-08",
+   "tema": "probabilidad",
+   "pregunta": "Si cada bit de un mensaje de 112 bits falla con probabilidad 0,01 de forma independiente, la probabilidad de recibirlo entero es…",
+   "opciones": [
+    "1 − 0,01·112",
+    "(0,99)¹¹²",
+    "0,99",
+    "0,01¹¹²"
+   ],
+   "clave": 1,
+   "explicacion": "Deben acertarse los 112 bits: (1 − p)¹¹², unos 0,32."
+  },
+  {
+   "id": "p3-09",
+   "tema": "cinemática",
+   "pregunta": "Dos aviones a 10 NM se acercan a 600 kt. ¿Cuánto falta para que se encuentren?",
+   "opciones": [
+    "10 s",
+    "6 min",
+    "600 s",
+    "60 s"
+   ],
+   "clave": 3,
+   "explicacion": "10 NM / 600 kt = 1/60 h = 60 s."
+  },
+  {
+   "id": "p3-10",
+   "tema": "python",
+   "pregunta": "¿Qué devuelve int('8D', 16)?",
+   "opciones": [
+    "un error",
+    "8",
+    "141",
+    "13"
+   ],
+   "clave": 2,
+   "explicacion": "8D en hexadecimal es 8·16 + 13 = 141."
+  }
+ ]
+}

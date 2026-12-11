@@ -1,0 +1,54 @@
+{
+ "capitulo": 24,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E24.1",
+   "nombre": "Confundir verificación y validación",
+   "sintoma": "Todas las pruebas pasan y se concluye que el sistema es seguro",
+   "explicacion": "Verificar es comprobar que se cumple el requisito; validar, que el requisito es el adecuado. En el laboratorio, ADC-A-05 se cumple y el bloqueo total tarda más de 20 s en detectarse."
+  },
+  {
+   "id": "E24.2",
+   "nombre": "Requisito sin prueba",
+   "sintoma": "La matriz tiene una fila vacía y nadie lo ve",
+   "explicacion": "Cada requisito con método «prueba» necesita al menos una prueba que lo verifique; el script lo lista."
+  },
+  {
+   "id": "E24.3",
+   "nombre": "Prueba sin requisito",
+   "sintoma": "Pruebas que pasan pero no verifican nada pedido",
+   "explicacion": "O falta un requisito (y hay que escribirlo) o la prueba sobra; código sin requisito es código muerto o funcionalidad no pedida."
+  },
+  {
+   "id": "E24.4",
+   "nombre": "CAS con la fórmula incompresible a cualquier velocidad",
+   "sintoma": "√(2qc/ρ0) en un avión rápido",
+   "explicacion": "La compresibilidad pesa con el Mach; a la velocidad de un dron la diferencia es de décimas de por ciento, a 250 m/s no."
+  },
+  {
+   "id": "E24.5",
+   "nombre": "Altitud de presión tomada por altura sobre el terreno",
+   "sintoma": "El dron «vuela a 120 m» según el ADC en un día de bajas presiones",
+   "explicacion": "La altitud de presión es la ISA con esa presión: depende del QNH y de la temperatura."
+  },
+  {
+   "id": "E24.6",
+   "nombre": "Pitot bloqueado siempre da velocidad cero",
+   "sintoma": "Esperar que el bloqueo se vea como una caída",
+   "explicacion": "Con toma y drenaje bloqueados, la presión total queda atrapada y la velocidad indicada sube al subir el avión: el pitot hace de altímetro."
+  },
+  {
+   "id": "E24.7",
+   "nombre": "Requisito medido desde el instante equivocado",
+   "sintoma": "«Detecta en menos de 2 s» y el peligro dura 8 s",
+   "explicacion": "El tiempo de detección debe medirse desde el fallo, no desde que la discrepancia supera el umbral."
+  },
+  {
+   "id": "E24.8",
+   "nombre": "Pruebas con el mismo error que el código",
+   "sintoma": "La prueba calcula lo esperado con la misma función que prueba",
+   "explicacion": "El valor esperado sale de una fuente independiente: tabla ISA, fórmula inversa o cálculo a mano."
+  }
+ ]
+}

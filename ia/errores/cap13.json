@@ -1,0 +1,60 @@
+{
+ "capitulo": 13,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E13.1",
+   "nombre": "Etiqueta sin invertir",
+   "sintoma": "La etiqueta 203 se escribe 10000011 en los bits 1-8 y el receptor lee 301",
+   "explicacion": "La etiqueta sale con su bit más significativo primero: en el campo de bits 1-8 va invertida (11000001 para 203)."
+  },
+  {
+   "id": "E13.2",
+   "nombre": "Paridad par",
+   "sintoma": "Todas las palabras dan error de paridad en el receptor",
+   "explicacion": "ARINC 429 usa paridad impar: el bit 32 deja un número impar de unos en la palabra."
+  },
+  {
+   "id": "E13.3",
+   "nombre": "BNR sin complemento a dos",
+   "sintoma": "−3,2° llega como +3,2° o como un valor enorme",
+   "explicacion": "El signo es el bit 29 y los negativos van en complemento a dos sobre los bits significativos más el signo."
+  },
+  {
+   "id": "E13.4",
+   "nombre": "Resolución mal calculada",
+   "sintoma": "Usar rango/2^(bits−1) o rango/(2^bits − 1)",
+   "explicacion": "El bit más significativo pesa rango/2; el menos significativo, rango/2^bits."
+  },
+  {
+   "id": "E13.5",
+   "nombre": "Ignorar el SSM",
+   "sintoma": "Se usa un dato marcado como «sin dato calculado» o «prueba funcional»",
+   "explicacion": "El SSM dice si el dato vale: el receptor debe descartarlo si no es «normal»."
+  },
+  {
+   "id": "E13.6",
+   "nombre": "Creer que la paridad lo detecta todo",
+   "sintoma": "Una palabra con datos de un parámetro y etiqueta de otro pasa como buena",
+   "explicacion": "La paridad solo detecta un número impar de bits cambiados; un error de quien monta la palabra genera paridad correcta. Hacen falta vigilancias de coherencia."
+  },
+  {
+   "id": "E13.7",
+   "nombre": "1553 sin respuesta ni hueco",
+   "sintoma": "Un mensaje de 4 palabras «dura» 80 µs",
+   "explicacion": "Hay que sumar la orden, la palabra de estado, la respuesta del terminal (4 a 12 µs) y el hueco (al menos 4 µs)."
+  },
+  {
+   "id": "E13.8",
+   "nombre": "CAN sin relleno de bits",
+   "sintoma": "La trama de 8 bytes con identificador de 29 bits ocupa 131 bits en el cálculo del peor caso",
+   "explicacion": "En el peor caso se inserta un bit de relleno cada cuatro de la parte rellenable: 160 bits."
+  },
+  {
+   "id": "E13.9",
+   "nombre": "MIL-STD-1553B como vigente",
+   "sintoma": "Citar la B como la revisión actual",
+   "explicacion": "La vigente es la MIL-STD-1553C, de 2018; la B terminó en su Notice 4."
+  }
+ ]
+}

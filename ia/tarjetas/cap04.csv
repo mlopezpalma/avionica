@@ -1,0 +1,14 @@
+FHA;Evaluación de peligros funcionales: lista las condiciones de fallo de cada función, su efecto y su clase.;cap04
+PSSA;Evaluación preliminar de la seguridad del sistema: comprueba que la arquitectura propuesta puede cumplir los objetivos y asigna requisitos y DAL.;cap04
+SSA;Evaluación final de la seguridad del sistema: demuestra con el diseño real que se cumplen los objetivos de la FHA.;cap04
+CCA;Análisis de causa común: zonas (ZSA), riesgos particulares (PRA) y modos comunes (CMA).;cap04
+Árbol de fallos;Modelo deductivo: del suceso cumbre a las combinaciones de sucesos básicos que lo causan, con puertas Y y O.;cap04
+FMEA;Análisis inductivo: para cada componente, sus modos de fallo, su tasa y su efecto.;cap04
+Corte mínimo;Conjunto mínimo de sucesos básicos que, si ocurren todos, producen el suceso cumbre.;cap04
+Aproximación de sucesos raros;"P(cumbre) ≈ suma de las probabilidades de los cortes mínimos; vale si son pequeñas.";cap04
+Fallo latente;"Fallo que no se manifiesta hasta que otro lo pone en juego; su probabilidad media es ≈ λτ/2 con inspección cada τ.";cap04
+Importancia de Birnbaum;P(cumbre | el suceso ocurre) − P(cumbre | no ocurre): cuánto cambia el riesgo con ese suceso.;cap04
+Importancia de Fussell-Vesely;Fracción del riesgo que viene de los cortes que contienen el suceso.;cap04
+Disimilitud;Canales con distinto principio, diseño o software, para que no compartan causas de fallo.;cap04
+Puerta k de n;El suceso ocurre si fallan k o más de n entradas: votación 2 de 3, por ejemplo.;cap04
+QF72 (2008);Un A330 cabeceó dos veces bruscamente por picos de ángulo de ataque de una ADIRU y una limitación del algoritmo del computador de mandos (ATSB, AO-2008-070).;cap04

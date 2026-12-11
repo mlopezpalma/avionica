@@ -1,0 +1,39 @@
+{
+ "antes": {
+  "casos": 5,
+  "fallos": [],
+  "sentencias": 1.0,
+  "decision": true,
+  "condicion": true,
+  "mcdc": 0.75,
+  "sin_mcdc": [
+   "confirmado"
+  ],
+  "sugeridos": {
+   "confirmado": [
+    [
+     1,
+     1,
+     0,
+     1
+    ]
+   ]
+  },
+  "requisitos_sin_prueba": [
+   "REQ-04"
+  ],
+  "minimo": 5
+ },
+ "despues": {
+  "casos": 6,
+  "fallos": [],
+  "sentencias": 1.0,
+  "decision": true,
+  "condicion": true,
+  "mcdc": 1.0,
+  "sin_mcdc": [],
+  "sugeridos": {},
+  "requisitos_sin_prueba": [],
+  "minimo": 5
+ }
+}

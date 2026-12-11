@@ -1,0 +1,21 @@
+{
+ "descripcion": "Red AFDX pequeña INVENTADA para el laboratorio 14: una sola red (la A), dos conmutadores y ocho sistemas finales. Enlaces virtuales, BAG y tamaños plausibles, pero no los de ningún avión.",
+ "latencia_conmutador_us": 16,
+ "conmutadores": {"SW1": ["ADIRU1", "ADIRU2", "FCC1", "FCC2"],
+                  "SW2": ["DU1", "DU2", "FMS", "EEC"]},
+ "enlaces_virtuales": [
+  {"vl": "VL01", "origen": "ADIRU1", "destinos": ["FCC1", "FCC2", "DU1", "FMS"], "bag_ms": 2, "util": 120},
+  {"vl": "VL02", "origen": "ADIRU2", "destinos": ["FCC1", "FCC2", "DU2", "FMS"], "bag_ms": 2, "util": 120},
+  {"vl": "VL03", "origen": "FCC1", "destinos": ["DU1", "DU2"], "bag_ms": 4, "util": 300},
+  {"vl": "VL04", "origen": "FCC2", "destinos": ["DU1", "DU2"], "bag_ms": 4, "util": 300},
+  {"vl": "VL05", "origen": "FMS", "destinos": ["DU1", "DU2", "FCC1", "FCC2"], "bag_ms": 8, "util": 1000},
+  {"vl": "VL06", "origen": "FMS", "destinos": ["FCC1", "FCC2"], "bag_ms": 16, "util": 200},
+  {"vl": "VL07", "origen": "EEC", "destinos": ["DU1", "DU2", "FCC1"], "bag_ms": 8, "util": 400},
+  {"vl": "VL08", "origen": "DU1", "destinos": ["FMS"], "bag_ms": 32, "util": 64},
+  {"vl": "VL09", "origen": "DU2", "destinos": ["FMS"], "bag_ms": 32, "util": 64},
+  {"vl": "VL10", "origen": "FCC1", "destinos": ["EEC"], "bag_ms": 8, "util": 80},
+  {"vl": "VL11", "origen": "FCC2", "destinos": ["EEC"], "bag_ms": 8, "util": 80},
+  {"vl": "VL12", "origen": "ADIRU1", "destinos": ["EEC"], "bag_ms": 16, "util": 100},
+  {"vl": "VL13", "origen": "FMS", "destinos": ["DU1", "DU2"], "bag_ms": 64, "util": 1471}
+ ]
+}

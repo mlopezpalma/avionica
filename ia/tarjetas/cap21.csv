@@ -1,0 +1,12 @@
+Categorías de operación de UAS en la UE;Abierta, específica y certificada (Reglamento de Ejecución (UE) 2019/947), por el riesgo de la operación.;cap21
+Límites básicos de la categoría abierta;Masa máxima al despegue inferior a 25 kg y altura de hasta 120 m sobre la superficie (art. 4 del 2019/947).;cap21
+¿Qué es SORA?;"Specific Operations Risk Assessment: metodología de evaluación del riesgo de la categoría específica; la 2.5 está en los AMC desde 2025.";cap21
+Servicios U-space obligatorios;Identificación de red, geoconsciencia, autorización de vuelo e información de tráfico (Reglamento de Ejecución (UE) 2021/664).;cap21
+Trama MAVLink 2;0xFD, 9 bytes más de cabecera, carga de hasta 255 bytes sin ceros finales, 2 de suma CRC-16/MCRF4XX y 13 de firma opcional.;cap21
+CRC_EXTRA;Byte que resume nombre y campos del mensaje y se acumula en la suma: detecta definiciones distintas en emisor y receptor.;cap21
+Potencia en estacionario (cantidad de movimiento);P = T^(3/2)/√(2ρA), dividida por la figura de mérito y el rendimiento eléctrico.;cap21
+Carga de disco;"Empuje dividido por el área barrida; a más carga, más potencia por newton: P/T ∝ √(DL/ρ).";cap21
+Salvaguardas típicas de un autopiloto;Regreso a casa por pérdida de enlace, batería baja o salida de la geocerca, con persistencia.;cap21
+Máxima aproximación;"t = −(r·v)/|v|² con posición y velocidad relativas; distancia = |r + v·t|.";cap21
+Alcance de detección necesario;Velocidad de cierre por el tiempo de detectar, decidir y maniobrar.;cap21
+SITL;Software in the loop: el código del autopiloto corre en un ordenador contra un simulador de vuelo.;cap21

@@ -1,0 +1,34 @@
+{
+ "ruido": 1.0,
+ "semilla": 13,
+ "salto_aoa": 2.0,
+ "palabras": 76,
+ "recibidas": 76,
+ "iguales": 76,
+ "duracion_rafaga": 0.02736,
+ "carga_alta": 0.02736,
+ "carga_baja": 0.21888,
+ "alarmas": [
+  {
+   "n": 20,
+   "bits": 32,
+   "paridad_ok": false,
+   "etiqueta": "203",
+   "valor": null,
+   "alarma": "paridad"
+  },
+  {
+   "n": 48,
+   "bits": 32,
+   "paridad_ok": true,
+   "etiqueta": "221",
+   "valor": 16.4794921875,
+   "alarma": "salto de ángulo de ataque"
+  }
+ ],
+ "fallos": {
+  "etiqueta": 48,
+  "bit": 20,
+  "w_bnr_aoa": 3782707337
+ }
+}

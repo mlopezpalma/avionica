@@ -1,0 +1,100 @@
+{
+ "nominal": {
+  "potencia_W": 547.8668959248419,
+  "rho": 1.2132827836852849,
+  "tiempo_s": 190.19999999999348,
+  "energia_Wh": 28.945634334694986,
+  "energia_util_Wh": 177.60000000000002,
+  "autonomia_min": 19.449979692625604,
+  "error_lateral_m": 4.805748607971807,
+  "sucesos": [
+   [
+    20.0,
+    "punto 1 alcanzado"
+   ],
+   [
+    52.5,
+    "punto 2 alcanzado"
+   ],
+   [
+    79.9,
+    "punto 3 alcanzado"
+   ],
+   [
+    112.3,
+    "punto 4 alcanzado"
+   ],
+   [
+    129.7,
+    "punto 5 alcanzado"
+   ],
+   [
+    147.1,
+    "punto 6 alcanzado"
+   ],
+   [
+    168.5,
+    "punto 7 alcanzado"
+   ],
+   [
+    168.5,
+    "misión hecha: aterrizar"
+   ],
+   [
+    190.2,
+    "en tierra"
+   ]
+  ],
+  "telemetria": {
+   "tramas": 951,
+   "bytes": 28526,
+   "error_max_m": 0.005559564893474089
+  },
+  "carga_enlace": 0.1078125,
+  "carga_enlace_firmada": 0.1439236111111111,
+  "baudios": 57600
+ },
+ "sin_enlace": {
+  "potencia_W": 547.8668959248419,
+  "rho": 1.2132827836852849,
+  "tiempo_s": 167.89999999999475,
+  "energia_Wh": 25.551903284938483,
+  "energia_util_Wh": 177.60000000000002,
+  "autonomia_min": 19.449979692625604,
+  "error_lateral_m": 4.805748607971807,
+  "sucesos": [
+   [
+    20.0,
+    "punto 1 alcanzado"
+   ],
+   [
+    52.5,
+    "punto 2 alcanzado"
+   ],
+   [
+    79.9,
+    "punto 3 alcanzado"
+   ],
+   [
+    95.2,
+    "enlace perdido: RTL"
+   ],
+   [
+    126.5,
+    "sobre casa: aterrizar"
+   ],
+   [
+    167.9,
+    "en tierra"
+   ]
+  ],
+  "telemetria": {
+   "tramas": 640,
+   "bytes": 19195,
+   "error_max_m": 0.005554247453403605
+  },
+  "carga_enlace": 0.1078125,
+  "carga_enlace_firmada": 0.1439236111111111,
+  "baudios": 57600
+ }
+}

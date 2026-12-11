@@ -1,0 +1,13 @@
+Radar primario;"Mide ecos; alcance ∝ raíz cuarta de la potencia (R⁴).";cap11
+Radar secundario;"Interroga a 1030 MHz y el transpondedor contesta a 1090 MHz; alcance ∝ raíz cuadrada (R²).";cap11
+Modo A;Código de identidad de cuatro dígitos octales: 4096 códigos.;cap11
+Modo C;Altitud de presión en pasos de 100 ft (código Gillham).;cap11
+Modo S;Dirección OACI única de 24 bits e interrogación selectiva.;cap11
+Preámbulo de modo S;"8 µs; pulsos de 0,5 µs que empiezan a 0, 1, 3,5 y 4,5 µs.";cap11
+PPM de modo S;"1 Mbit/s; un 1 lleva el pulso en la primera mitad del bit y un 0 en la segunda.";cap11
+DF17;Squitter extendido de ADS-B: DF, CA, ICAO (24), ME (56) y paridad (24) = 112 bits.;cap11
+Paridad de modo S;"CRC de 24 bits con generador FFF409; el resto de un DF17 válido es 0.";cap11
+CPR;"Posición compacta: rejillas par (6°) e impar (360/59°); un par de mensajes da la posición global.";cap11
+Altitud en ADS-B;Con el bit Q a 1: h = 25·N − 1000 ft.;cap11
+Multilateración;"Diferencias de tiempo de llegada a varias estaciones; la precisión depende de la GDOP.";cap11
+ALOHA puro;P(sin solape) = exp(−2(N − 1)rτ).;cap11

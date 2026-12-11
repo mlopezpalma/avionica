@@ -1,0 +1,54 @@
+{
+ "capitulo": 6,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E6.1",
+   "nombre": "Integrar sin quitar el sesgo",
+   "sintoma": "Una IMU quieta en la mesa «se mueve» cientos de metros en dos minutos",
+   "explicacion": "Un sesgo b de acelerómetro, integrado dos veces, da ½·b·t². Hay que estimarlo en reposo y restarlo, y aun así el residuo crece."
+  },
+  {
+   "id": "E6.2",
+   "nombre": "Olvidar la gravedad o su signo",
+   "sintoma": "La posición vertical crece a 4,9·t² metros o el cabeceo sale con el signo cambiado",
+   "explicacion": "El acelerómetro mide fuerza específica: en reposo marca −g en el eje que apunta abajo. Hay que sumar la gravedad del modelo después de girar a ejes de navegación."
+  },
+  {
+   "id": "E6.3",
+   "nombre": "Confundir sesgo con inclinación",
+   "sintoma": "Se calibra el sesgo del acelerómetro con la IMU algo inclinada y se da por bueno",
+   "explicacion": "En reposo, un sesgo b y una inclinación b/g dan la misma lectura: no se distinguen sin girar la IMU o sin una referencia externa."
+  },
+  {
+   "id": "E6.4",
+   "nombre": "Creer que el error de un acelerómetro crece sin límite en una inercial de avión",
+   "sintoma": "Se predicen miles de kilómetros de error tras una hora por un sesgo de 100 µg",
+   "explicacion": "En el canal horizontal, el lazo de Schuler (la posición fija la vertical) convierte el error en una oscilación de unos 84 min acotada en 2b/ωs²."
+  },
+  {
+   "id": "E6.5",
+   "nombre": "Olvidar que la deriva del giróscopo sí acumula",
+   "sintoma": "Se afirma que el lazo de Schuler acota todos los errores",
+   "explicacion": "Una deriva ε inclina la vertical calculada sin cesar: el error de posición crece como R·ε·t, unos 0,6 NM/h por cada 0,01 °/h."
+  },
+  {
+   "id": "E6.6",
+   "nombre": "Pedir giro-compás a un MEMS de consumo",
+   "sintoma": "Se intenta sacar el rumbo de la rotación terrestre con giróscopos de 10 °/h",
+   "explicacion": "La señal útil es Ω·cos φ, unos 11 °/h en Barcelona; el error de rumbo es ε/(Ω·cos φ). Con ε del orden de la señal no hay rumbo: hace falta magnetómetro o GNSS."
+  },
+  {
+   "id": "E6.7",
+   "nombre": "Cabeceo solo con el acelerómetro en maniobra",
+   "sintoma": "El horizonte de un AHRS casero oscila o se inclina en un viraje coordinado",
+   "explicacion": "En maniobra el acelerómetro mide gravedad más aceleración: solo vale en baja frecuencia. Se combina con el giróscopo (filtro complementario o de Kalman)."
+  },
+  {
+   "id": "E6.8",
+   "nombre": "Unidades de deriva mezcladas",
+   "sintoma": "Se usa 0,01 °/h como si fuera 0,01 °/s o en grados sin pasar a radianes",
+   "explicacion": "1 °/h = π/180/3600 rad/s ≈ 4,85 × 10⁻⁶ rad/s. Escribe la unidad en cada línea del cálculo."
+  }
+ ]
+}

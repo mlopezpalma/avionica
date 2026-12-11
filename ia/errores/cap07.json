@@ -1,0 +1,54 @@
+{
+ "capitulo": 7,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E7.1",
+   "nombre": "Distancia oblicua tomada por horizontal",
+   "sintoma": "Sobre la estación el DME marca 5 NM y se concluye que hay 5 NM hasta ella",
+   "explicacion": "El DME mide la distancia oblicua; la horizontal es √(d² − h²), y la diferencia es grande cerca de la estación y a gran altura."
+  },
+  {
+   "id": "E7.2",
+   "nombre": "Olvidar el retardo del transpondedor",
+   "sintoma": "Distancias del DME unas 4 NM mayores de lo que deben",
+   "explicacion": "La estación responde 50 µs después (canal X); hay que restarlo antes de multiplicar por c/2."
+  },
+  {
+   "id": "E7.3",
+   "nombre": "Error angular tratado como error en metros",
+   "sintoma": "Se cree que un VOR con 1° de error es igual de bueno a 10 que a 100 NM",
+   "explicacion": "Un error angular se convierte en un desvío D·sen(error), que crece con la distancia."
+  },
+  {
+   "id": "E7.4",
+   "nombre": "Confundir radial y rumbo",
+   "sintoma": "Se vuela el radial 090 hacia la estación con rumbo 090",
+   "explicacion": "El radial es la dirección desde la estación; para ir hacia ella por el radial 090 se vuela con rumbo 270."
+  },
+  {
+   "id": "E7.5",
+   "nombre": "Sensibilidad constante del ILS",
+   "sintoma": "Se cree que un punto de la aguja del localizador son los mismos metros a 10 NM que en el umbral",
+   "explicacion": "El ILS da desviaciones angulares: el mismo punto son cientos de metros lejos y decenas cerca. Por eso la aguja se vuelve más sensible al acercarse."
+  },
+  {
+   "id": "E7.6",
+   "nombre": "Pedir alcance más allá del horizonte",
+   "sintoma": "Se espera recibir un VOR a 200 NM volando a 3000 ft",
+   "explicacion": "VHF y UHF viajan en visión directa; el alcance es √(2kRh) para cada extremo, con k ≈ 4/3."
+  },
+  {
+   "id": "E7.7",
+   "nombre": "Ignorar el multitrayecto",
+   "sintoma": "Se atribuye a ruido un error de varios grados que depende del radial",
+   "explicacion": "Un obstáculo que refleja la señal variable desplaza su fase hasta asin(a); el remedio es el emplazamiento o el VOR Doppler, no promediar."
+  },
+  {
+   "id": "E7.8",
+   "nombre": "Categorías de aproximación confundidas con equipos",
+   "sintoma": "Se dice que un ILS «es» CAT III y por eso cualquier avión puede aterrizar con niebla",
+   "explicacion": "La categoría es de la operación: depende del equipo de tierra, del avión, de la tripulación y de los mínimos de altura de decisión y RVR."
+  }
+ ]
+}

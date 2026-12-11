@@ -1,0 +1,54 @@
+{
+ "capitulo": 8,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E8.1",
+   "nombre": "Olvidar el reloj del receptor",
+   "sintoma": "Intentar posicionar con tres satélites o tratar c·δt como error de cada satélite",
+   "explicacion": "El sesgo del reloj del receptor es común a todas las pseudodistancias: es la cuarta incógnita, por eso hacen falta cuatro satélites."
+  },
+  {
+   "id": "E8.2",
+   "nombre": "Confundir precisión con integridad",
+   "sintoma": "«El GPS da 3 m, así que vale para una aproximación de precisión»",
+   "explicacion": "La precisión es el error típico al 95 %; la integridad es la garantía de avisar a tiempo cuando el error supera el límite de alerta, con una probabilidad muy pequeña de no hacerlo."
+  },
+  {
+   "id": "E8.3",
+   "nombre": "Leer el HDOP como un error en metros",
+   "sintoma": "«HDOP 1,2, error de 1,2 m»",
+   "explicacion": "El DOP es adimensional: multiplica el error de cada pseudodistancia. Error rms horizontal ≈ σ·HDOP."
+  },
+  {
+   "id": "E8.4",
+   "nombre": "Tomar el nivel de protección por el error",
+   "sintoma": "«El HPL es 18 m, luego me equivoco 18 m»",
+   "explicacion": "El HPL es una cota que el error solo supera con una probabilidad muy pequeña; el error real suele ser mucho menor."
+  },
+  {
+   "id": "E8.5",
+   "nombre": "RAIM con cuatro satélites",
+   "sintoma": "Esperar detección de fallos con cuatro satélites",
+   "explicacion": "Con cuatro no sobra ninguna medida y los residuos son cero: hacen falta cinco para detectar y seis para excluir."
+  },
+  {
+   "id": "E8.6",
+   "nombre": "Promediar errores correlados como si fueran independientes",
+   "sintoma": "Dar σ/√N como error de la media de 15 min de NMEA",
+   "explicacion": "Los errores de GNSS están correlados durante minutos; la media apenas mejora. Cuenta muestras independientes, no fijos."
+  },
+  {
+   "id": "E8.7",
+   "nombre": "Interferencia sin horizonte ni geometría",
+   "sintoma": "Decir que un inhibidor de coche afecta a un avión a 300 km o que nunca afecta en vuelo",
+   "explicacion": "Haz el balance: potencia, pérdida en espacio libre y horizonte radioeléctrico. Un avión alto ve emisores lejanos en tierra."
+  },
+  {
+   "id": "E8.8",
+   "nombre": "Normas con versión equivocada",
+   "sintoma": "Citar DO-229D o el SIB 2022-02R3 como vigentes",
+   "explicacion": "En diciembre de 2026: DO-229F (2020) y SIB 2022-02R4 (2026). Compruébalo en la tabla de fuentes."
+  }
+ ]
+}

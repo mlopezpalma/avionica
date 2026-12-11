@@ -1,0 +1,12 @@
+DO-326B / ED-202B;Proceso de seguridad de la información en aeronavegabilidad (Airworthiness Security Process Specification), 2024.;cap22
+DO-356A / ED-203A;Métodos y consideraciones para la seguridad de la información en aeronavegabilidad.;cap22
+DO-355A / ED-204A;Seguridad de la información en la aeronavegabilidad continuada.;cap22
+Part-IS;Gestión de riesgos de seguridad de la información de organizaciones: Reglamentos (UE) 2022/1645 (desde 16-10-2025) y 2023/203 (desde 22-02-2026).;cap22
+AMC 20-42;Medios aceptables de EASA para la evaluación de riesgos de seguridad de la información en aeronavegabilidad (ED Decision 2020/006/R).;cap22
+¿Por qué ADS-B no está autenticado?;"Cada mensaje lleva 56 bits útiles en 120 µs de un canal compartido; una firma ocuparía varios mensajes.";cap22
+Ocupación con ALOHA puro;Probabilidad de no solaparse = e^(−2G), con G = aviones · mensajes/s · duración.;cap22
+TDOA;"Diferencia de tiempo de llegada a receptores sincronizados; 1 ns son 0,30 m.";cap22
+Suplantación de GNSS frente a interferencia;"La interferencia niega la señal; la suplantación da una señal falsa creíble.";cap22
+Límite de la prueba INS frente a GNSS;Un arrastre con aceleración menor que k·σb se esconde en la deriva de la inercial.;cap22
+SIB 2022-02;"Boletín de EASA sobre interferencias y suplantación de GNSS; revisión R4 de julio de 2026.";cap22
+Defensa en profundidad;Varias barreras independientes: segmentación de dominios, autenticación, monitores de plausibilidad y procedimientos.;cap22

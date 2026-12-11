@@ -1,0 +1,54 @@
+{
+ "capitulo": 16,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E16.1",
+   "nombre": "Caudal volumétrico como si fuera másico",
+   "sintoma": "El mismo ventilador enfría igual a nivel del mar y en un compartimento sin presurizar",
+   "explicacion": "Lo que se lleva el calor es la masa de aire: ṁ = ρ·V̇, y a 12 km la densidad ISA es una cuarta parte."
+  },
+  {
+   "id": "E16.2",
+   "nombre": "Arrhenius con energía de activación inventada",
+   "sintoma": "Usar 0,7 eV para todo y presentar el MTBF como dato",
+   "explicacion": "La energía de activación depende del mecanismo de fallo; las predicciones son estimaciones con hipótesis, no medidas."
+  },
+  {
+   "id": "E16.3",
+   "nombre": "Condensador calculado desde la tensión nominal",
+   "sintoma": "Calcular el mantenimiento desde 28 V",
+   "explicacion": "El corte puede llegar con la barra en su mínimo normal (22 V en MIL-STD-704F); se diseña desde ahí."
+  },
+  {
+   "id": "E16.4",
+   "nombre": "Energía del condensador con V² en lugar de V1² − V2²",
+   "sintoma": "Usar ½CV² entero",
+   "explicacion": "El convertidor deja de funcionar por debajo de su tensión mínima: solo sirve la energía entre V1 y V2."
+  },
+  {
+   "id": "E16.5",
+   "nombre": "DO-160 citada sin versión o con una H inexistente",
+   "sintoma": "Citar «DO-160H»",
+   "explicacion": "La vigente es la DO-160G (2010, ED-14G); la H aún no se ha publicado."
+  },
+  {
+   "id": "E16.6",
+   "nombre": "DO-254 para cualquier circuito",
+   "sintoma": "Aplicar todo DO-254 a una placa de resistencias",
+   "explicacion": "DO-254 se aplica con todo su rigor al hardware electrónico complejo (FPGA, ASIC) de niveles altos; AC 20-152A acota su uso."
+  },
+  {
+   "id": "E16.7",
+   "nombre": "MTBF como vida",
+   "sintoma": "Un MTBF de 20 000 h significa que el equipo dura 20 000 h",
+   "explicacion": "Con tasa constante, solo el 37 % llega al MTBF sin fallar; es una media de una población, no una garantía."
+  },
+  {
+   "id": "E16.8",
+   "nombre": "Ignorar la radiación a altitud de crucero",
+   "sintoma": "Diseñar la memoria de configuración de una FPGA sin vigilar perturbaciones",
+   "explicacion": "Los neutrones atmosféricos cambian bits; se mitiga con detección y corrección, barrido periódico y redundancia (IEC 62396-1)."
+  }
+ ]
+}

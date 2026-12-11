@@ -1,0 +1,14 @@
+{
+ "descripcion": "Parámetros de un computador de datos de aire DIDÁCTICO e INVENTADO, con el formato de ARINC 429. Las etiquetas, rangos y bits significativos no son los de la norma: las reales están en ARINC 429 parte 1.",
+ "emisor": "ADC",
+ "velocidad": 100000,
+ "parametros": [
+  {"nombre": "altitud", "etiqueta": "203", "formato": "BNR", "rango": 131072, "bits": 17, "hz": 16, "unidad": "ft"},
+  {"nombre": "velocidad calibrada", "etiqueta": "206", "formato": "BNR", "rango": 1024, "bits": 14, "hz": 16, "unidad": "kt"},
+  {"nombre": "mach", "etiqueta": "205", "formato": "BNR", "rango": 4.096, "bits": 16, "hz": 8, "unidad": ""},
+  {"nombre": "temperatura total", "etiqueta": "211", "formato": "BNR", "rango": 512, "bits": 11, "hz": 2, "unidad": "°C"},
+  {"nombre": "ángulo de ataque", "etiqueta": "221", "formato": "BNR", "rango": 180, "bits": 12, "hz": 16, "unidad": "°"},
+  {"nombre": "velocidad vertical", "etiqueta": "212", "formato": "BNR", "rango": 32768, "bits": 11, "hz": 16, "unidad": "ft/min"},
+  {"nombre": "presión barométrica", "etiqueta": "235", "formato": "BCD", "resolucion": 0.1, "cifras": 5, "hz": 2, "unidad": "hPa"}
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "capitulo": 23,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E23.1",
+   "nombre": "Potencia de crucero como la de estacionario",
+   "sintoma": "Alcance de un eVTOL calculado con la potencia de despegue durante todo el vuelo",
+   "explicacion": "En crucero el ala sostiene el peso: P = W·V/(L/D·η), varias veces menor que la de estacionario."
+  },
+  {
+   "id": "E23.2",
+   "nombre": "Energía específica de la celda como la de la batería",
+   "sintoma": "Usar la cifra de la celda para el paquete y el alcance sale inflado",
+   "explicacion": "El paquete añade carcasa, refrigeración y protecciones; además solo se usa una fracción de la energía y hay que guardar reserva."
+  },
+  {
+   "id": "E23.3",
+   "nombre": "Más rotores siempre es más seguro",
+   "sintoma": "Ocho rotores «dan» 10⁻¹² por hora",
+   "explicacion": "La causa común (software de control, batería, red eléctrica) pone un suelo β·λ que no baja con más rotores."
+  },
+  {
+   "id": "E23.4",
+   "nombre": "La regla del tres con muestras correlacionadas",
+   "sintoma": "Contar cada imagen de un vídeo como una prueba independiente",
+   "explicacion": "Las imágenes consecutivas casi iguales no son independientes; el número efectivo de pruebas es mucho menor."
+  },
+  {
+   "id": "E23.5",
+   "nombre": "Probar estadísticamente un objetivo catastrófico",
+   "sintoma": "Decir que basta con ensayar un sistema de IA muchas horas para llegar a 10⁻⁹",
+   "explicacion": "Hacen falta unos 3 × 10⁹ casos independientes sin fallo; se necesita garantía de diseño, monitores y arquitectura."
+  },
+  {
+   "id": "E23.6",
+   "nombre": "Dar por certificada una aeronave en desarrollo",
+   "sintoma": "Afirmar que un eVTOL concreto ya tiene certificado de tipo de EASA o de la FAA",
+   "explicacion": "Comprueba en la fuente oficial y con fecha: a diciembre de 2026 los grandes programas occidentales seguían sin certificado de tipo."
+  },
+  {
+   "id": "E23.7",
+   "nombre": "Confundir piloto único con piloto automático",
+   "sintoma": "Pensar que operar con un piloto es «el piloto automático hace todo»",
+   "explicacion": "El problema es la incapacitación del piloto: un respaldo que actúe cuando falta, con su probabilidad de fallo cuando se le necesita."
+  }
+ ]
+}

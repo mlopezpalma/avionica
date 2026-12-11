@@ -1,0 +1,16 @@
+{
+ "descripcion": "Escenario INVENTADO del laboratorio 22: cuatro receptores ADS-B en tierra, un avión real, un emisor falso en tierra que anuncia un avión fantasma, y los parámetros (hipotéticos) de la prueba de suplantación de GNSS con la inercial.",
+ "receptores_m": [[0, 0, 50], [40000, 0, 120], [0, 40000, 80], [40000, 40000, 200]],
+ "sigma_t_ns": 50,
+ "prob_falsa_alarma": 0.001,
+ "real": {"inicio_m": [5000, 8000, 9000], "vel_ms": [180, 120, 0]},
+ "fantasma": {"emisor_m": [12000, 15000, 2], "inicio_m": [30000, 5000, 3000], "vel_ms": [-100, 150, 5]},
+ "duracion_s": 120,
+ "gnss": {
+  "sigma_g_m": 3.0,
+  "k": 5.0,
+  "t_max_s": 600,
+  "sigma_b_ms2": {"navegacion": 0.00025, "tactica": 0.002, "mems": 0.01},
+  "a_suplantador_ms2": [0.0005, 0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1]
+ }
+}

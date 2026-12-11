@@ -1,0 +1,151 @@
+{
+ "parte": 1,
+ "titulo": "Fundamentos (capítulos 1 a 4)",
+ "instrucciones": "Contesta sin calculadora ni IA: es para situarte, no para calificar. Unos 15 minutos.",
+ "umbrales": {
+  "refuerzo": [
+   0,
+   5
+  ],
+  "estandar": [
+   6,
+   8
+  ],
+  "ampliacion": [
+   9,
+   10
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "p1-01",
+   "tema": "unidades",
+   "pregunta": "Un bus transmite a 100 kbit/s. ¿Cuánto dura un bit?",
+   "opciones": [
+    "10 µs",
+    "100 µs",
+    "1 µs",
+    "10 ms"
+   ],
+   "clave": 0,
+   "explicacion": "1/100 000 s = 10 µs."
+  },
+  {
+   "id": "p1-02",
+   "tema": "binario",
+   "pregunta": "¿Cuántos valores distintos caben en un campo de 8 bits?",
+   "opciones": [
+    "8",
+    "128",
+    "255",
+    "256"
+   ],
+   "clave": 3,
+   "explicacion": "2⁸ = 256 (de 0 a 255)."
+  },
+  {
+   "id": "p1-03",
+   "tema": "probabilidad",
+   "pregunta": "Dos sucesos independientes tienen probabilidad 10⁻⁴ cada uno. ¿Probabilidad de que ocurran los dos?",
+   "opciones": [
+    "2 × 10⁻⁴",
+    "10⁻⁸",
+    "10⁻²",
+    "10⁻¹⁶"
+   ],
+   "clave": 1,
+   "explicacion": "Se multiplican: 10⁻⁴ · 10⁻⁴ = 10⁻⁸."
+  },
+  {
+   "id": "p1-04",
+   "tema": "probabilidad",
+   "pregunta": "Un equipo falla con tasa constante λ. ¿Probabilidad de que falle antes de t?",
+   "opciones": [
+    "λt siempre",
+    "1 − e^(−λt)",
+    "e^(−λt)",
+    "λ/t"
+   ],
+   "clave": 1,
+   "explicacion": "Ley exponencial; λt es solo la aproximación cuando λt ≪ 1."
+  },
+  {
+   "id": "p1-05",
+   "tema": "logaritmos",
+   "pregunta": "¿Cuántos órdenes de magnitud hay entre 10⁻⁵ y 10⁻⁹?",
+   "opciones": [
+    "4",
+    "5",
+    "9",
+    "14"
+   ],
+   "clave": 0,
+   "explicacion": "9 − 5 = 4."
+  },
+  {
+   "id": "p1-06",
+   "tema": "física",
+   "pregunta": "La presión atmosférica, al subir:",
+   "opciones": [
+    "sube",
+    "baja aproximadamente de forma exponencial",
+    "baja linealmente siempre",
+    "no cambia hasta 11 km"
+   ],
+   "clave": 1,
+   "explicacion": "Equilibrio hidrostático con un gas ideal: decrece casi exponencialmente."
+  },
+  {
+   "id": "p1-07",
+   "tema": "señales",
+   "pregunta": "Un parámetro se envía a 16 Hz. ¿Cada cuánto llega un dato nuevo?",
+   "opciones": [
+    "16 ms",
+    "62,5 ms",
+    "160 ms",
+    "1,6 s"
+   ],
+   "clave": 1,
+   "explicacion": "1/16 s = 62,5 ms."
+  },
+  {
+   "id": "p1-08",
+   "tema": "control",
+   "pregunta": "Un lazo cerrado de control compara:",
+   "opciones": [
+    "la salida medida con la referencia",
+    "dos sensores entre sí",
+    "la entrada con la potencia",
+    "nada: actúa a ciegas"
+   ],
+   "clave": 0,
+   "explicacion": "El error es referencia menos medida."
+  },
+  {
+   "id": "p1-09",
+   "tema": "python",
+   "pregunta": "¿Qué imprime print(sum(x * 2 for x in [1, 2, 3]))?",
+   "opciones": [
+    "6",
+    "12",
+    "[2, 4, 6]",
+    "error"
+   ],
+   "clave": 1,
+   "explicacion": "2 + 4 + 6 = 12."
+  },
+  {
+   "id": "p1-10",
+   "tema": "redes",
+   "pregunta": "En una red con N nodos donde cada uno tiene un cable propio con cada uno de los demás, el número de cables crece como:",
+   "opciones": [
+    "N",
+    "N log N",
+    "N²",
+    "2ᴺ"
+   ],
+   "clave": 2,
+   "explicacion": "N(N − 1)/2 cables: crece con N²."
+  }
+ ]
+}

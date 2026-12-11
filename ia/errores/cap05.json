@@ -1,0 +1,54 @@
+{
+ "capitulo": 5,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E5.1",
+   "nombre": "Bernoulli incompresible a alta velocidad",
+   "sintoma": "La velocidad calculada con √(2qc/ρ) sale varios nudos mayor que la CAS a 300 kt",
+   "explicacion": "El aire se comprime en la sonda; por encima de unos 100 kt hay que usar la fórmula isentrópica (Saint-Venant)."
+  },
+  {
+   "id": "E5.2",
+   "nombre": "Confundir CAS, EAS y TAS",
+   "sintoma": "Se compara la velocidad del anemómetro con la del GNSS en crucero y «sobra» casi el doble",
+   "explicacion": "La CAS es la que daría la qc medida en ISA al nivel del mar; la TAS es la velocidad real respecto al aire: M·√(γRT). Arriba son muy distintas."
+  },
+  {
+   "id": "E5.3",
+   "nombre": "Usar la temperatura total como estática",
+   "sintoma": "La TAS sale unos nudos mayor de lo debido en crucero",
+   "explicacion": "La sonda mide la temperatura de remanso, más alta: SAT = TAT/(1 + 0,2·r·M²)."
+  },
+  {
+   "id": "E5.4",
+   "nombre": "Altímetro mal calado",
+   "sintoma": "Con QNH bajo y el altímetro en 1013,25, el avión vuela más bajo de lo que indica",
+   "explicacion": "El altímetro da la altitud de presión respecto al calaje: unos 27 ft por hPa cerca del suelo."
+  },
+  {
+   "id": "E5.5",
+   "nombre": "Ignorar el error de temperatura",
+   "sintoma": "Un día muy frío se confía en el altímetro para salvar un obstáculo cercano",
+   "explicacion": "Con aire frío, las capas de presión están más juntas: la altura real sobre el campo es menor que la indicada, en proporción a T/T_ISA."
+  },
+  {
+   "id": "E5.6",
+   "nombre": "Diagnóstico al revés de un pitot obstruido",
+   "sintoma": "La CAS sube al subir y baja al bajar, y se cree que el avión acelera",
+   "explicacion": "Con toma y drenaje del pitot obstruidos, pt queda atrapada; al bajar ps, qc = pt − ps crece: el anemómetro actúa como un altímetro."
+  },
+  {
+   "id": "E5.7",
+   "nombre": "Diagnóstico al revés de una estática obstruida",
+   "sintoma": "Altímetro y variómetro congelados o retrasados, y CAS baja en ascenso",
+   "explicacion": "La ps atrapada no baja al subir: la altitud no cambia y qc = pt − ps se queda corta en ascenso y larga en descenso."
+  },
+  {
+   "id": "E5.8",
+   "nombre": "Votar entre canales con causa común",
+   "sintoma": "Tres ADC iguales que coinciden se dan por buenos con hielo",
+   "explicacion": "Si las tres sondas se hielan a la vez, coinciden en el error. Hace falta una referencia disímil: ángulo de ataque, inercial, empuje o GNSS."
+  }
+ ]
+}

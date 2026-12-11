@@ -1,0 +1,33 @@
+{
+ "descripcion": "Dron cuadrirrotor y misión INVENTADOS para el laboratorio 21. Valores plausibles (masa, hélices de 15 pulgadas, batería de unos 220 Wh), no los de ningún modelo comercial.",
+ "masa_kg": 4.5,
+ "rotores": 4,
+ "diametro_m": 0.38,
+ "fm": 0.6,
+ "eta": 0.85,
+ "bateria_wh": 222,
+ "util": 0.8,
+ "reserva": 0.3,
+ "altitud_campo_m": 100,
+ "isa_dt": 0,
+ "v_crucero": 10.0,
+ "v_ascenso": 3.0,
+ "v_descenso": 1.5,
+ "a_max": 3.0,
+ "k_lateral": 0.4,
+ "viento_ms": [0.0, 6.0],
+ "radio_acept_m": 3.0,
+ "geocerca_m": 500,
+ "altura_max_m": 120,
+ "altura_rtl_m": 40,
+ "origen_latlon": [41.5, 2.0],
+ "puntos": [
+  [0, 0, 60],
+  [300, 0, 60],
+  [300, 250, 60],
+  [0, 250, 60],
+  [0, 100, 60],
+  [150, 100, 60],
+  [0, 0, 30]
+ ]
+}

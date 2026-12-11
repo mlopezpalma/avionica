@@ -1,0 +1,25 @@
+{
+ "descripcion": "Sistema de datos de aire INVENTADO de un bimotor: tres canales (sonda pitot y computador de datos de aire) y un monitor disimilar que compara con una velocidad sintética (ángulo de ataque e inercial). Tasas, fracciones de modo, intervalos e hipótesis son didácticos, no de ningún equipo real.",
+ "t_vuelo_h": 2.0,
+ "objetivo_h": 1e-9,
+ "suceso_cumbre": "velocidad errónea en los dos PFD sin aviso",
+ "canal": [
+  {"nombre": "sonda pitot", "lam": 2e-5, "modos": [
+   {"modo": "obstrucción parcial (hielo, insectos)", "fraccion": 0.7,
+    "efecto": "dato erróneo", "detectado": false},
+   {"modo": "rotura o desconexión", "fraccion": 0.3,
+    "efecto": "pérdida del dato", "detectado": true}]},
+  {"nombre": "computador de datos de aire", "lam": 1e-4, "modos": [
+   {"modo": "pérdida total de la salida", "fraccion": 0.7,
+    "efecto": "pérdida del dato", "detectado": true},
+   {"modo": "salida congelada con validez", "fraccion": 0.1,
+    "efecto": "dato erróneo", "detectado": false},
+   {"modo": "error de escala del sensor de presión", "fraccion": 0.05,
+    "efecto": "dato erróneo", "detectado": false},
+   {"modo": "ruido detectado por la autoprueba", "fraccion": 0.15,
+    "efecto": "pérdida del dato", "detectado": true}]}
+ ],
+ "causa_comun": {"nombre": "hielo en las tres sondas", "lam": 1e-7},
+ "monitor": {"nombre": "monitor de velocidad sintética", "lam": 1e-5,
+             "tau_h": 500}
+}

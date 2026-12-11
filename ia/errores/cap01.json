@@ -1,0 +1,54 @@
+{
+ "capitulo": 1,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E1.1",
+   "nombre": "Olvidar el hueco entre palabras",
+   "sintoma": "Capacidad de 429 de 3125 palabras/s a alta velocidad",
+   "explicacion": "Cada palabra ocupa 32 bits y deja al menos 4 tiempos de bit nulos: 36 tiempos de bit por palabra."
+  },
+  {
+   "id": "E1.2",
+   "nombre": "Confundir kbit/s con palabras/s",
+   "sintoma": "Comparar 116 palabras/s con 12,5 kbit/s y concluir que cabe de sobra o que no cabe",
+   "explicacion": "Pasa todo a la misma unidad: palabras/s · 36 bit = bit/s."
+  },
+  {
+   "id": "E1.3",
+   "nombre": "Probabilidad por vuelo como si fuera por hora",
+   "sintoma": "Comparar la pérdida en un vuelo de 5 h directamente con 10⁻⁹ por hora",
+   "explicacion": "AMC 25.1309 habla de probabilidad media por hora de vuelo: divide la del vuelo por su duración."
+  },
+  {
+   "id": "E1.4",
+   "nombre": "Multiplicar probabilidades de sucesos que no son independientes",
+   "sintoma": "Tres canales de 10⁻⁴ dan 10⁻¹² y se da por cumplido el objetivo",
+   "explicacion": "La causa común (mismo software, mismo hielo en las tomas, misma alimentación) pone un suelo βλ que la redundancia no baja."
+  },
+  {
+   "id": "E1.5",
+   "nombre": "Creer que 10⁻⁹ significa «nunca»",
+   "sintoma": "Decir que una condición catastrófica no puede ocurrir",
+   "explicacion": "Es un objetivo medio por condición; con unas cien condiciones y una flota grande, el total es del orden de 10⁻⁷ por hora."
+  },
+  {
+   "id": "E1.6",
+   "nombre": "Confundir DAL con probabilidad",
+   "sintoma": "«El software DAL A falla 10⁻⁹ por hora»",
+   "explicacion": "El DAL fija el rigor del proceso de desarrollo; al software no se le asigna una tasa de fallo."
+  },
+  {
+   "id": "E1.7",
+   "nombre": "IMA = menos cables siempre",
+   "sintoma": "Afirmar que una red AFDX tiene menos conexiones para cualquier número de equipos",
+   "explicacion": "Con pocos equipos y pocos receptores, los pares 429 pueden ser menos que los enlaces de dos redes; la ventaja crece con N."
+  },
+  {
+   "id": "E1.8",
+   "nombre": "Bus 429 bidireccional",
+   "sintoma": "Un solo par para que dos equipos se hablen",
+   "explicacion": "Un par 429 tiene un único emisor; el diálogo necesita dos pares."
+  }
+ ]
+}

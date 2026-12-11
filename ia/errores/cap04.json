@@ -1,0 +1,54 @@
+{
+ "capitulo": 4,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E4.1",
+   "nombre": "Sumar probabilidades de una puerta Y",
+   "sintoma": "Dos canales redundantes de 10⁻⁴ «dan» 2 × 10⁻⁴",
+   "explicacion": "Una puerta Y multiplica (si son independientes); la O es la que, para sucesos raros, suma."
+  },
+  {
+   "id": "E4.2",
+   "nombre": "Multiplicar sucesos que no son independientes",
+   "sintoma": "Tres canales con la misma sonda o el mismo software se multiplican como si nada",
+   "explicacion": "Las causas comunes se modelan como sucesos básicos propios (o con β) y se buscan con el análisis de causa común."
+  },
+  {
+   "id": "E4.3",
+   "nombre": "Olvidar los fallos latentes",
+   "sintoma": "El monitor se trata como si fallara solo durante el vuelo",
+   "explicacion": "Un fallo que nadie ve se acumula hasta la inspección: su probabilidad media es ≈ λτ/2, cientos de veces la de un vuelo."
+  },
+  {
+   "id": "E4.4",
+   "nombre": "No dividir por la duración del vuelo",
+   "sintoma": "Se compara una probabilidad por vuelo con 10⁻⁹ por hora",
+   "explicacion": "AMC 25.1309 habla de probabilidad media por hora de vuelo: divide la del vuelo por su duración media."
+  },
+  {
+   "id": "E4.5",
+   "nombre": "Cortes no mínimos",
+   "sintoma": "La lista de cortes incluye {A} y {A, B}, y la probabilidad sale de más",
+   "explicacion": "Aplica la absorción: si A basta, {A, B} no es mínimo."
+  },
+  {
+   "id": "E4.6",
+   "nombre": "Calcular un suceso repetido dos veces",
+   "sintoma": "En (A O B) Y (A O C) se multiplica P(A O B) por P(A O C)",
+   "explicacion": "A aparece en las dos ramas: las ramas no son independientes. Usa cortes mínimos o el cálculo exacto."
+  },
+  {
+   "id": "E4.7",
+   "nombre": "FMEA de pérdida y no de error",
+   "sintoma": "La FMEA solo lista «el equipo deja de funcionar»",
+   "explicacion": "Lo peligroso suele ser el dato erróneo con apariencia válida. Cada modo de fallo, con su efecto y si se detecta."
+  },
+  {
+   "id": "E4.8",
+   "nombre": "Confiar en el número sin mirar las hipótesis",
+   "sintoma": "«El sistema cumple 10⁻⁹» con tasas inventadas o modos de fallo que faltan",
+   "explicacion": "El árbol solo cubre los modos que alguien imaginó; la SSA revisa las hipótesis con datos de servicio y ensayos."
+  }
+ ]
+}

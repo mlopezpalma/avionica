@@ -1,0 +1,54 @@
+{
+ "capitulo": 19,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E19.1",
+   "nombre": "Signo del timón de profundidad",
+   "sintoma": "El lazo de actitud diverge en cuanto se cierra",
+   "explicacion": "En el convenio del libro, timón positivo baja el morro (Cm de δe negativo): para subir el morro la orden es negativa. Comprueba el signo con un escalón en lazo abierto antes de cerrar el lazo."
+  },
+  {
+   "id": "E19.2",
+   "nombre": "Lazo exterior tan rápido como el interior",
+   "sintoma": "La captura de altitud oscila o no se establece al subir kh",
+   "explicacion": "Un lazo exterior debe ser varias veces más lento que el interior (separación de escalas de tiempo); si no, ve el retraso del interior como un desfase que le quita margen de fase."
+  },
+  {
+   "id": "E19.3",
+   "nombre": "Olvidar la energía",
+   "sintoma": "El avión pierde velocidad en cada subida aunque la altitud sale perfecta",
+   "explicacion": "Subir convierte energía cinética en potencial: ½V² + g·h. Sin empuje automático, el timón solo reparte la energía que hay; el empuje la aporta."
+  },
+  {
+   "id": "E19.4",
+   "nombre": "Captura que empieza tarde",
+   "sintoma": "Salto de la velocidad vertical y tirón de carga al pasar de V/S a ALT*",
+   "explicacion": "Si la orden de captura es kh·Δh, hay que empezar cuando |Δh| = |h'|/kh; antes o después la orden salta."
+  },
+  {
+   "id": "E19.5",
+   "nombre": "Integrador sin antiwindup",
+   "sintoma": "Sobrepasos enormes tras una saturación larga",
+   "explicacion": "Mientras la salida está saturada, el integrador sigue acumulando error; al salir, devuelve ese error de golpe. Hay que congelarlo o descargarlo."
+  },
+  {
+   "id": "E19.6",
+   "nombre": "Modo no anunciado",
+   "sintoma": "La tripulación cree que el empuje automático controla la velocidad y no lo hace",
+   "explicacion": "Cada transición de modo debe verse en el anunciador de modos del PFD; casos como el Asiana 214 (modo HOLD) muestran el coste de una transición no advertida."
+  },
+  {
+   "id": "E19.7",
+   "nombre": "Probabilidad por aproximación como si fuera por hora",
+   "sintoma": "Comparar la pérdida del aterrizaje automático en los últimos 30 s directamente con 10⁻⁹ por hora",
+   "explicacion": "El riesgo del aterrizaje se expresa por aproximación (por exposición), no por hora de vuelo; hay que decir la base de cada cifra."
+  },
+  {
+   "id": "E19.8",
+   "nombre": "Un solo sensor para una función crítica",
+   "sintoma": "Un radioaltímetro defectuoso manda el empuje a ralentí en la aproximación",
+   "explicacion": "Si una ley de modo toma una decisión crítica con un solo sensor, su fallo se propaga sin voto; es la lección del TK1951. Compara fuentes o vigila la coherencia."
+  }
+ ]
+}

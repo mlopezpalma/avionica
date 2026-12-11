@@ -1,0 +1,12 @@
+Requisito de alto nivel;Lo que el sistema debe hacer, visto desde fuera, verificable y con su método de verificación.;cap24
+Trazabilidad;Enlaces de cada requisito a su código y a sus pruebas, y de vuelta.;cap24
+Verificación;Comprobar que el producto cumple sus requisitos.;cap24
+Validación;Comprobar que los requisitos son los correctos y completos.;cap24
+Requisito sin prueba;Una fila vacía en la matriz: algo pedido que nadie ha comprobado.;cap24
+Prueba sin requisito;Una columna vacía: o falta un requisito o la prueba sobra.;cap24
+Código sin requisito;"Código muerto o funcionalidad no pedida; DO-178C pide que todo el código trace a requisitos.";cap24
+CAS;a0·√(5·[(qc/p0 + 1)^(2/7) − 1]): la velocidad que daría el pitot con la atmósfera al nivel del mar.;cap24
+TAS;M·√(γRT), con M de qc y p: la velocidad respecto al aire.;cap24
+Bloqueo de la toma con drenaje libre;La presión total se iguala a la estática y la velocidad indicada cae a cero.;cap24
+Bloqueo de toma y drenaje;La presión total queda atrapada: la velocidad indicada sube al subir.;cap24
+Monitor de coherencia;Compara la TAS con la velocidad sobre el suelo y un viento máximo, con persistencia y enclavamiento.;cap24

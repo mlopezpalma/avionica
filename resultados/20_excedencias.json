@@ -1,0 +1,116 @@
+{
+ "descripcion": "Registro inventado; umbral de toma dura inventado; reglas según FSF ALAR 7.1",
+ "persistencia": 2.0,
+ "techo_ft": 1000.0,
+ "vref": 135.0,
+ "fs": 8.0,
+ "t_toma": 235.875,
+ "nz_max_registrado": 1.4502219845155495,
+ "con_persistencia": [
+  {
+   "regla": "velocidad alta",
+   "inicio": 160.625,
+   "duracion": 6.875,
+   "pico": 168.48157886538917,
+   "altura": 968.0605880938074
+  },
+  {
+   "regla": "descenso fuerte",
+   "inicio": 186.0,
+   "duracion": 6.0,
+   "pico": -1435.4871957109478,
+   "altura": 640.915523988494
+  }
+ ],
+ "sin_persistencia": [
+  {
+   "regla": "velocidad alta",
+   "inicio": 160.375,
+   "duracion": 0.125,
+   "pico": 156.35877486753935,
+   "altura": 962.4362757558159
+  },
+  {
+   "regla": "velocidad alta",
+   "inicio": 160.625,
+   "duracion": 6.875,
+   "pico": 168.48157886538917,
+   "altura": 968.0605880938074
+  },
+  {
+   "regla": "velocidad alta",
+   "inicio": 167.75,
+   "duracion": 0.125,
+   "pico": 156.1867848040312,
+   "altura": 869.8724241591193
+  },
+  {
+   "regla": "descenso fuerte",
+   "inicio": 186.0,
+   "duracion": 6.0,
+   "pico": -1435.4871957109478,
+   "altura": 640.915523988494
+  },
+  {
+   "regla": "descenso fuerte",
+   "inicio": 206.0,
+   "duracion": 1.0,
+   "pico": -1521.4300900492472,
+   "altura": 390.3441991943989
+  }
+ ],
+ "falsas_alarmas": [
+  {
+   "k": 1,
+   "persistencia_s": 0.125,
+   "teoria": 234.1536862855993,
+   "simulacion": 237.2
+  },
+  {
+   "k": 2,
+   "persistencia_s": 0.25,
+   "teoria": 1.9194832552028127,
+   "simulacion": 2.2
+  },
+  {
+   "k": 3,
+   "persistencia_s": 0.375,
+   "teoria": 0.01573503294118578,
+   "simulacion": 0.0
+  },
+  {
+   "k": 4,
+   "persistencia_s": 0.5,
+   "teoria": 0.00012898849781007397,
+   "simulacion": 0.0
+  },
+  {
+   "k": 16,
+   "persistencia_s": 2.0,
+   "teoria": 1.1878208056141728e-29,
+   "simulacion": 0.0
+  }
+ ],
+ "picos": [
+  {
+   "fs": 4,
+   "min": 1.0,
+   "max": 1.8995445172691054
+  },
+  {
+   "fs": 8,
+   "min": 1.4233243821464816,
+   "max": 1.8999915288771705
+  },
+  {
+   "fs": 16,
+   "min": 1.7596260079077726,
+   "max": 1.8999915288771705
+  },
+  {
+   "fs": 32,
+   "min": 1.86396299363438,
+   "max": 1.8999915288771705
+  }
+ ]
+}

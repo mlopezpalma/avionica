@@ -1,0 +1,14 @@
+¿Qué dice el artículo 33 del Convenio de Chicago?;Que los Estados reconocen los certificados de aeronavegabilidad del Estado de matrícula si cumplen al menos los mínimos de la OACI.;cap03
+¿Qué anexo de la OACI trata la aeronavegabilidad?;El Anexo 8, Airworthiness of Aircraft (13.ª edición, 2022).;cap03
+Reglamento base de EASA;"Reglamento (UE) 2018/1139; la Parte 21 (certificación de productos y organizaciones) está en el Reglamento (UE) 748/2012.";cap03
+Especificación de certificación de grandes aviones;CS-25 de EASA (enmienda 28) y 14 CFR parte 25 de la FAA.;cap03
+Requisito de sistemas en CS-25;CS 25.1309, con su medio de cumplimiento AMC 25.1309 (en la FAA, § 25.1309 y AC 25.1309-1B).;cap03
+ARP4754B;"Guía de desarrollo de aviones y sistemas civiles (SAE, 2023; EUROCAE ED-79B): requisitos, validación, verificación y FDAL/IDAL.";cap03
+ARP4761A;"Guía del proceso de evaluación de la seguridad (SAE, 2023; EUROCAE ED-135): FHA, PSSA, SSA, FTA, FMEA, CCA.";cap03
+DO-178C;"Software en equipos embarcados (RTCA, 2011; ED-12C). Reconocida por AMC 20-115D y AC 20-115D.";cap03
+DO-254;"Garantía de diseño del hardware electrónico complejo (RTCA, 2000; ED-80). Reconocida por AMC 20-152A y AC 20-152A.";cap03
+DO-160G;"Condiciones de entorno y procedimientos de ensayo de equipos embarcados (RTCA, 2010; ED-14G).";cap03
+Niveles de software y clases de fallo;A catastrófica, B peligrosa, C mayor, D menor, E sin efecto.;cap03
+Cobertura estructural por nivel (DO-178C);"A: MC/DC, decisiones y sentencias; B: decisiones y sentencias; C: sentencias.";cap03
+¿Es el DAL una probabilidad?;No: fija el rigor del proceso. La probabilidad se exige a los fallos aleatorios del hardware.;cap03
+FDAL frente a IDAL;FDAL: nivel de la función, por su peor condición de fallo. IDAL: nivel de cada elemento de software o hardware que la implementa.;cap03

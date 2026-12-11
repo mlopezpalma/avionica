@@ -1,0 +1,54 @@
+{
+ "capitulo": 12,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E12.1",
+   "nombre": "Alertar por distancia",
+   "sintoma": "Avisos a una distancia fija",
+   "explicacion": "TCAS usa la tau: tiempo hasta el máximo acercamiento."
+  },
+  {
+   "id": "E12.2",
+   "nombre": "Tau en unidades mezcladas",
+   "sintoma": "Taus en horas o en fracciones",
+   "explicacion": "τ (s) = 3600·r (NM)/v (kt)."
+  },
+  {
+   "id": "E12.3",
+   "nombre": "Sin DMOD",
+   "sintoma": "No hay aviso con un intruso muy cerca que se acerca despacio",
+   "explicacion": "Usa la tau modificada, que llega a 0 dentro del radio DMOD."
+  },
+  {
+   "id": "E12.4",
+   "nombre": "Solo la prueba horizontal",
+   "sintoma": "RA con aviones separados 5000 ft",
+   "explicacion": "El aviso exige a la vez la prueba horizontal y la vertical."
+  },
+  {
+   "id": "E12.5",
+   "nombre": "Respuesta instantánea",
+   "sintoma": "Separaciones del RA demasiado optimistas",
+   "explicacion": "Supón 5 s de retardo y 0,25 g hasta 1500 ft/min."
+  },
+  {
+   "id": "E12.6",
+   "nombre": "Prioridad del control sobre el RA",
+   "sintoma": "Seguir la orden del control contra el RA",
+   "explicacion": "El RA prevalece; hacer lo contrario anula la maniobra coordinada del otro avión."
+  },
+  {
+   "id": "E12.7",
+   "nombre": "Signo del factor F",
+   "sintoma": "F negativo en plena microrráfaga",
+   "explicacion": "Viento horizontal positivo de cola y vertical positivo hacia arriba."
+  },
+  {
+   "id": "E12.8",
+   "nombre": "Sumar dBZ",
+   "sintoma": "Dos núcleos de 40 dBZ suman 80 dBZ",
+   "explicacion": "Pasa a Z lineal, suma y vuelve a decibelios."
+  }
+ ]
+}

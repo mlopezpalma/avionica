@@ -1,0 +1,54 @@
+{
+ "capitulo": 14,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E14.1",
+   "nombre": "Ethernet conmutada = determinista",
+   "sintoma": "Afirmar que basta un conmutador para que la latencia esté acotada",
+   "explicacion": "Sin conformación en origen ni vigilancia en los conmutadores, una cola puede crecer sin límite. AFDX acota porque cada enlace virtual tiene BAG y Lmax y los conmutadores filtran lo que se pasa."
+  },
+  {
+   "id": "E14.2",
+   "nombre": "Olvidar preámbulo y hueco",
+   "sintoma": "Una trama de 1518 bytes tarda 121,4 µs a 100 Mbit/s",
+   "explicacion": "En el cable ocupa 1518 + 8 de preámbulo e inicio + 12 de hueco: 1538 bytes."
+  },
+  {
+   "id": "E14.3",
+   "nombre": "Confundir BAG con periodo exacto",
+   "sintoma": "Suponer que las tramas de un enlace virtual salen exactamente cada BAG",
+   "explicacion": "El BAG es la separación mínima; puede haber menos tráfico, y el jitter del sistema final desplaza las salidas hasta 500 µs."
+  },
+  {
+   "id": "E14.4",
+   "nombre": "Sumar solo tiempos de transmisión",
+   "sintoma": "La latencia de extremo a extremo es la suma de los tiempos de la propia trama en cada enlace",
+   "explicacion": "Falta la espera en cola detrás de las ráfagas de los demás enlaces virtuales y la latencia tecnológica de cada conmutador."
+  },
+  {
+   "id": "E14.5",
+   "nombre": "Tomar la simulación por el peor caso",
+   "sintoma": "Usar el máximo simulado como cota para certificar",
+   "explicacion": "Una simulación da un límite inferior del peor caso; la cota la da el análisis (cálculo de red, trayectorias)."
+  },
+  {
+   "id": "E14.6",
+   "nombre": "Ráfaga constante a lo largo del camino",
+   "sintoma": "Usar la misma ráfaga b en todos los puertos",
+   "explicacion": "Tras un puerto con retardo D la ráfaga crece a b + r·D; ignorarlo da cotas optimistas."
+  },
+  {
+   "id": "E14.7",
+   "nombre": "Redes A y B como dos medias redes",
+   "sintoma": "Repartir el tráfico entre A y B para tener el doble de capacidad",
+   "explicacion": "A y B llevan las mismas tramas; el receptor acepta la primera válida por número de secuencia. Es redundancia, no capacidad."
+  },
+  {
+   "id": "E14.8",
+   "nombre": "Un dato que llega es un dato fresco",
+   "sintoma": "No vigilar la edad de los datos que llegan por la red",
+   "explicacion": "Un dato repetido o retenido llega con formato correcto; hace falta un monitor de datos rancios (número de secuencia, contador o marca de tiempo). Es lo que se perdía en el 787 tras 51 días encendido."
+  }
+ ]
+}

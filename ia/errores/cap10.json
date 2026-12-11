@@ -1,0 +1,54 @@
+{
+ "capitulo": 10,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E10.1",
+   "nombre": "Alcance de la VHF por potencia",
+   "sintoma": "Se calcula que más potencia da más alcance en VHF",
+   "explicacion": "Por encima de unos cientos de km manda el horizonte radioeléctrico: d = √(2kRh) por cada antena."
+  },
+  {
+   "id": "E10.2",
+   "nombre": "Olvidar la refracción",
+   "sintoma": "Alcance un 15 % menor que el de las tablas",
+   "explicacion": "La atmósfera normal curva las ondas: usa k = 4/3."
+  },
+  {
+   "id": "E10.3",
+   "nombre": "Unidades de la pérdida en espacio libre",
+   "sintoma": "Pérdidas de 60 dB de más o de menos",
+   "explicacion": "20·log₁₀(4πdf/c) con d en m y f en Hz, o la forma con constantes para km y MHz, pero sin mezclar."
+  },
+  {
+   "id": "E10.4",
+   "nombre": "Ancho de banda del ruido",
+   "sintoma": "SNR absurda",
+   "explicacion": "B es el ancho del filtro del canal (8,33 o 25 kHz), no el de la banda."
+  },
+  {
+   "id": "E10.5",
+   "nombre": "8,33 kHz exactos",
+   "sintoma": "2278 canales en vez de 2280",
+   "explicacion": "La separación es 25/3 kHz: tres canales por cada canal de 25 kHz."
+  },
+  {
+   "id": "E10.6",
+   "nombre": "Retardo de satélite de un tramo",
+   "sintoma": "120 ms por geoestacionario",
+   "explicacion": "Avión-satélite-tierra son dos tramos, y la distancia depende de la elevación."
+  },
+  {
+   "id": "E10.7",
+   "nombre": "Tasa bruta como útil",
+   "sintoma": "VDL modo 2 da 31,5 kbit/s al usuario",
+   "explicacion": "Hay codificación, cabeceras y acceso al canal: la tasa útil es menor."
+  },
+  {
+   "id": "E10.8",
+   "nombre": "Efecto captura en AM",
+   "sintoma": "«El receptor se queda con la emisora más fuerte»",
+   "explicacion": "Eso es la FM. En AM las dos se mezclan y aparece un latido a la diferencia de portadoras."
+  }
+ ]
+}

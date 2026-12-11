@@ -1,0 +1,12 @@
+{
+ "descripcion": "Requisitos INVENTADOS del sistema de datos de aire de un dron de ala fija (proyecto integrador, capítulo 24). Estilo DO-178C simplificado: cada requisito tiene un método de verificación.",
+ "requisitos": [
+  {"id": "ADC-A-01", "texto": "El ADC calculará la altitud de presión ISA a partir de la presión estática entre −500 m y 6000 m con un error de cálculo inferior a 0,5 m.", "metodo": "prueba", "origen": "SYS-03"},
+  {"id": "ADC-A-02", "texto": "El ADC calculará la velocidad calibrada a partir de la presión de impacto entre 0 y 60 m/s con un error de cálculo inferior a 0,05 m/s.", "metodo": "prueba", "origen": "SYS-04"},
+  {"id": "ADC-A-03", "texto": "El ADC calculará la velocidad verdadera a partir de la presión de impacto, la presión estática y la temperatura del aire, con un error de cálculo inferior a 0,05 m/s.", "metodo": "prueba", "origen": "SYS-04"},
+  {"id": "ADC-A-04", "texto": "El ADC marcará como inválidos los datos cuando la presión estática esté fuera de 30 a 110 kPa o la de impacto fuera de −50 a 4000 Pa.", "metodo": "prueba", "origen": "SYS-07"},
+  {"id": "ADC-A-05", "texto": "Si la diferencia entre la velocidad verdadera y la velocidad sobre el suelo del GNSS supera 15 m/s durante 1 s, el ADC marcará la velocidad como inválida en menos de 2 s desde el inicio de la discrepancia y la mantendrá inválida.", "metodo": "prueba", "origen": "SYS-07"},
+  {"id": "ADC-A-06", "texto": "El ADC calculará la velocidad vertical a partir de la altitud de presión con un filtro de primer orden de constante 0,5 s.", "metodo": "prueba", "origen": "SYS-05"},
+  {"id": "ADC-A-07", "texto": "El ADC publicará sus salidas a 50 Hz.", "metodo": "análisis", "origen": "SYS-02"}
+ ]
+}

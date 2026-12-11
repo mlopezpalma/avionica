@@ -1,0 +1,13 @@
+DO-254;"Guía de garantía de diseño del hardware electrónico de a bordo (RTCA, 2000; ED-80).";cap16
+AC 20-152A;Circular de la FAA (2022) que acepta DO-254 y precisa su aplicación al hardware complejo.;cap16
+DO-160G;"Condiciones ambientales y procedimientos de ensayo del equipo de a bordo (RTCA, 2010; ED-14G). La H aún no se ha publicado.";cap16
+MIL-STD-704F: 28 V;Régimen normal entre 22 y 29 V.;cap16
+¿Por qué 400 Hz?;El tamaño del núcleo de un transformador baja con la frecuencia: menos masa a igual potencia.;cap16
+Calor que se lleva el aire;P = ṁ·cp·ΔT, con cp ≈ 1005 J/(kg·K).;cap16
+Ventilador en altitud;Mueve volumen: el caudal másico cae con la densidad.;cap16
+Arrhenius;La tasa de fallo se multiplica por exp(Ea/k·(1/Tref − 1/T)).;cap16
+Condensador de mantenimiento;½·C·(V1² − V2²) = P·t/η, desde el mínimo normal de la barra.;cap16
+Ecuación de Miles;g eficaces = √(π/2·fn·Q·PSD) para un modo ante vibración aleatoria.;cap16
+Perturbación de un solo suceso;"Un neutrón cambia un bit; tasa = flujo·sección eficaz·bits.";cap16
+LRU;"Equipo que se cambia en la rampa; se repara en taller y vuelve al almacén de repuestos.";cap16
+Fuego de la batería del 787 (NTSB, 2014);"Cortocircuito interno de una celda, embalamiento térmico que pasó a las vecinas; el diseño no mitigaba el peor efecto.";cap16

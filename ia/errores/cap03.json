@@ -1,0 +1,54 @@
+{
+ "capitulo": 3,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E3.1",
+   "nombre": "DAL como probabilidad",
+   "sintoma": "«El software DAL A falla 10⁻⁹ por hora»",
+   "explicacion": "El DAL fija el rigor del proceso de desarrollo y verificación; a los errores de diseño del software no se les asigna tasa."
+  },
+  {
+   "id": "E3.2",
+   "nombre": "Versiones de normas equivocadas",
+   "sintoma": "Se cita ARP4754A, ARP4761 (1996), «DO-178D» o DO-160H como vigentes",
+   "explicacion": "Vigentes (diciembre de 2026): ARP4754B y ARP4761A (2023), DO-178C (2011), DO-254 (2000), DO-160G. Compruébalo en la tabla de fuentes."
+  },
+  {
+   "id": "E3.3",
+   "nombre": "Clasificar sin suponer a la tripulación",
+   "sintoma": "Se da por hecho que el piloto reaccionará en pocos segundos sin justificarlo",
+   "explicacion": "El tiempo de reacción supuesto cambia la clase. Hay que justificarlo con ensayos y factores humanos, y revisarlo si la función cambia."
+  },
+  {
+   "id": "E3.4",
+   "nombre": "Fallo único en una condición catastrófica",
+   "sintoma": "Una función de un solo canal con tasa baja se da por buena para una condición catastrófica",
+   "explicacion": "Además del número, AMC 25.1309 pide que ninguna condición catastrófica resulte de un solo fallo."
+  },
+  {
+   "id": "E3.5",
+   "nombre": "Olvidar el tiempo de exposición",
+   "sintoma": "Se usa la duración del vuelo para una función que solo importa en el aterrizaje, o al revés",
+   "explicacion": "La probabilidad del fallo se calcula en su exposición y luego se divide por la duración media del vuelo."
+  },
+  {
+   "id": "E3.6",
+   "nombre": "Confundir requisito y medio de cumplimiento",
+   "sintoma": "«DO-178C es obligatoria por ley»",
+   "explicacion": "El requisito está en la especificación (CS 25.1309); DO-178C es un medio aceptable de cumplimiento reconocido por AMC 20-115D y AC 20-115D."
+  },
+  {
+   "id": "E3.7",
+   "nombre": "Copiar el texto de una norma de pago",
+   "sintoma": "Se pegan tablas o párrafos de DO-178C o ARP4754B",
+   "explicacion": "Son documentos con derechos de autor: se cita título, versión y de qué tratan; las tablas, en la norma."
+  },
+  {
+   "id": "E3.8",
+   "nombre": "Bajar el DAL sin demostrar independencia",
+   "sintoma": "Se asignan niveles más bajos a los miembros de una arquitectura redundante sin análisis",
+   "explicacion": "La reducción por independencia exige demostrarla en el análisis de seguridad (ARP4761A) y seguir las opciones de la norma."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "margen": 0.5,
+ "lam": 0.0001,
+ "t": 2.0,
+ "beta": 0.01,
+ "federada": {
+  "filas": [
+   {
+    "equipo": "ADC",
+    "palabras_s": 116,
+    "velocidad": 12500,
+    "carga": 0.33408,
+    "receptores": 12,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "IRS",
+    "palabras_s": 565,
+    "velocidad": 100000,
+    "carga": 0.2034,
+    "receptores": 9,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "GNSS",
+    "palabras_s": 45,
+    "velocidad": 12500,
+    "carga": 0.1296,
+    "receptores": 3,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "FMS",
+    "palabras_s": 200,
+    "velocidad": 100000,
+    "carga": 0.072,
+    "receptores": 6,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "FCC",
+    "palabras_s": 220,
+    "velocidad": 100000,
+    "carga": 0.07919999999999999,
+    "receptores": 7,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "FADEC1",
+    "palabras_s": 88,
+    "velocidad": 12500,
+    "carga": 0.25344,
+    "receptores": 4,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "FADEC2",
+    "palabras_s": 88,
+    "velocidad": 12500,
+    "carga": 0.25344,
+    "receptores": 4,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "RA",
+    "palabras_s": 22,
+    "velocidad": 12500,
+    "carga": 0.06336,
+    "receptores": 5,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "MMR",
+    "palabras_s": 66,
+    "velocidad": 12500,
+    "carga": 0.19008,
+    "receptores": 6,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "TCAS",
+    "palabras_s": 44,
+    "velocidad": 12500,
+    "carga": 0.12672,
+    "receptores": 6,
+    "pares": 1,
+    "cabe": true
+   },
+   {
+    "equipo": "XPDR",
+    "palabras_s": 4,
+    "velocidad": 12500,
+    "carga": 0.011519999999999999,
+    "receptores": 2,
+    "pares": 1,
+    "cabe": true
+   }
+  ],
+  "pares": 11,
+  "entradas": 64,
+  "palabras_s": 1458,
+  "carga_max": 0.33408,
+  "todos_caben": true
+ },
+ "modular": {
+  "equipos": 17,
+  "enlaces": 34,
+  "bits_s": 46656,
+  "ocupacion": 0.00046656
+ },
+ "redundancia": {
+  "1": {
+   "sin_cc": 9.999000066662767e-05,
+   "con_cc": 9.999000066662767e-05
+  },
+  "2": {
+   "sin_cc": 1.9996000466537822e-08,
+   "con_cc": 1.0195970800430665e-06
+  },
+  "3": {
+   "sin_cc": 3.998801290094889e-12,
+   "con_cc": 1.0000028800583038e-06
+  }
+ }
+}

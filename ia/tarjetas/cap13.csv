@@ -1,0 +1,13 @@
+Campos de una palabra ARINC 429;Etiqueta (1-8), SDI (9-10), datos (11-29), SSM (30-31) y paridad impar (32).;cap13
+¿En qué orden sale la etiqueta 429?;Con su bit más significativo primero: en los bits 1-8 va invertida.;cap13
+Resolución de un dato BNR;rango/2^bits: el bit 28 pesa rango/2.;cap13
+Códigos SSM de un dato BNR;00 aviso de fallo, 01 sin dato calculado, 10 prueba funcional, 11 normal.;cap13
+¿Dónde va el signo de un dato BCD?;En el SSM: 00 positivo, 11 negativo.;cap13
+¿Qué detecta la paridad impar?;"Un número impar de bits cambiados; no los dobles ni los errores de quien monta la palabra.";cap13
+¿Cómo sabe un receptor 429 dónde empieza una palabra?;"Por el hueco de al menos 4 tiempos de bit nulos; la señal RZ lleva su propio reloj.";cap13
+MIL-STD-1553 en una línea;Bus de mando y respuesta a 1 Mbit/s, palabras de 20 bits, un controlador y hasta 31 terminales, normalmente doble.;cap13
+Respuesta de un terminal 1553;"Entre 4 y 12 µs tras la orden; el hueco entre mensajes es de al menos 4 µs.";cap13
+Revisión vigente de MIL-STD-1553;La C, de febrero de 2018.;cap13
+CAN en aviación;"ARINC 825 (825-4, 2018), sobre CAN con identificadores de 29 bits; añade CAN FD.";cap13
+Bits de una trama CAN de 8 bytes en el peor caso;135 con identificador de 11 bits y 160 con 29, por el relleno de bits.;cap13
+Modo de fallo del ADIRU del QF72 (ATSB);El módulo de CPU combinaba el valor de un parámetro con la etiqueta de otro: picos de ángulo de ataque con paridad correcta.;cap13

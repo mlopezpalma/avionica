@@ -1,0 +1,151 @@
+{
+ "parte": 2,
+ "titulo": "Sensores y navegación (capítulos 5 a 9)",
+ "instrucciones": "Contesta sin calculadora ni IA: es para situarte, no para calificar. Unos 15 minutos.",
+ "umbrales": {
+  "refuerzo": [
+   0,
+   5
+  ],
+  "estandar": [
+   6,
+   8
+  ],
+  "ampliacion": [
+   9,
+   10
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "p2-01",
+   "tema": "física",
+   "pregunta": "En un gas ideal p = ρRT. Si a presión constante la temperatura absoluta sube un 10 %, ¿qué le pasa a la densidad?",
+   "opciones": [
+    "Sube un 10 %",
+    "Baja alrededor de un 9 %",
+    "No cambia",
+    "Baja un 20 %"
+   ],
+   "clave": 1,
+   "explicacion": "ρ = p/(RT): ρ₂/ρ₁ = 1/1,1 ≈ 0,91, unos 9 % menos."
+  },
+  {
+   "id": "p2-02",
+   "tema": "física",
+   "pregunta": "La presión en un fluido en reposo cumple dp/dh = −ρg. ¿Qué dice esa ecuación?",
+   "opciones": [
+    "Que la presión crece con la altura",
+    "Que cada capa sostiene el peso de las de encima",
+    "Que la densidad es constante",
+    "Que la temperatura baja con la altura"
+   ],
+   "clave": 1,
+   "explicacion": "Es el equilibrio hidrostático: la diferencia de presión sostiene el peso de la capa."
+  },
+  {
+   "id": "p2-03",
+   "tema": "física",
+   "pregunta": "Bernoulli para un fluido incompresible: p + ½ρV² = constante. Si un fluido se frena hasta pararse, su presión…",
+   "opciones": [
+    "baja ½ρV²",
+    "sube ½ρV²",
+    "no cambia",
+    "sube ρV²"
+   ],
+   "clave": 1,
+   "explicacion": "La presión de remanso es la estática más la dinámica ½ρV²."
+  },
+  {
+   "id": "p2-04",
+   "tema": "cinemática",
+   "pregunta": "Un sensor tiene un error constante de aceleración b. Integrado dos veces durante t, ¿qué error de posición da?",
+   "opciones": [
+    "b·t",
+    "½·b·t²",
+    "b·t³/6",
+    "b/t"
+   ],
+   "clave": 1,
+   "explicacion": "Velocidad b·t; posición ½·b·t²."
+  },
+  {
+   "id": "p2-05",
+   "tema": "trigonometría",
+   "pregunta": "A 50 km de una antena, un error de dirección de 1° (0,0175 rad) se traduce en un desvío lateral de unos…",
+   "opciones": [
+    "17 m",
+    "175 m",
+    "870 m",
+    "8,7 km"
+   ],
+   "clave": 2,
+   "explicacion": "50 000 m · 0,0175 ≈ 870 m."
+  },
+  {
+   "id": "p2-06",
+   "tema": "señales",
+   "pregunta": "Dos señales de 30 Hz están desfasadas 90°. ¿Qué retraso temporal hay entre ellas?",
+   "opciones": [
+    "≈ 8,3 ms",
+    "≈ 33 ms",
+    "≈ 3 ms",
+    "90 ms"
+   ],
+   "clave": 0,
+   "explicacion": "El periodo es 1/30 s ≈ 33,3 ms; un cuarto de periodo son ≈ 8,3 ms."
+  },
+  {
+   "id": "p2-07",
+   "tema": "señales",
+   "pregunta": "Un filtro paso bajo de primer orden con constante de tiempo τ recibe un escalón. ¿Cuánto ha recorrido al cabo de τ?",
+   "opciones": [
+    "50 %",
+    "63 %",
+    "90 %",
+    "100 %"
+   ],
+   "clave": 1,
+   "explicacion": "1 − e⁻¹ ≈ 0,63."
+  },
+  {
+   "id": "p2-08",
+   "tema": "probabilidad",
+   "pregunta": "Promedias N medidas independientes con ruido de desviación típica σ. ¿Qué desviación típica tiene la media?",
+   "opciones": [
+    "σ",
+    "σ/N",
+    "σ/√N",
+    "σ·√N"
+   ],
+   "clave": 2,
+   "explicacion": "La varianza de la media es σ²/N."
+  },
+  {
+   "id": "p2-09",
+   "tema": "unidades",
+   "pregunta": "Una milla náutica son 1852 m y un nudo es una milla náutica por hora. ¿Cuántos m/s son 100 kt?",
+   "opciones": [
+    "≈ 51 m/s",
+    "≈ 28 m/s",
+    "≈ 100 m/s",
+    "≈ 185 m/s"
+   ],
+   "clave": 0,
+   "explicacion": "100 · 1852 / 3600 ≈ 51,4 m/s."
+  },
+  {
+   "id": "p2-10",
+   "tema": "python",
+   "pregunta": "Con NumPy, x = np.cumsum(a) * dt aproxima…",
+   "opciones": [
+    "la derivada de a",
+    "la integral de a",
+    "la media de a",
+    "la transformada de Fourier de a"
+   ],
+   "clave": 1,
+   "explicacion": "La suma acumulada por el paso es la integral por rectángulos (Euler)."
+  }
+ ]
+}

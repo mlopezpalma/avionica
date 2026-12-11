@@ -1,0 +1,14 @@
+¿Qué es un EFIS?;Electronic flight instrument system: pantallas que dibujan los instrumentos de vuelo a partir de datos digitales (PFD y ND).;cap17
+¿Qué presenta el PFD?;Actitud, velocidad calibrada, altitud, velocidad vertical, rumbo y los modos activos del piloto automático (FMA).;cap17
+¿Qué presenta el ND?;Navegación en planta: rumbo y derrota, ruta del FMS, viento, radar meteorológico, tráfico y terreno.;cap17
+EICAS y ECAM;Sistemas de indicación de motores y de alertas a la tripulación: EICAS en Boeing, ECAM en Airbus, con procedimientos en pantalla.;cap17
+Ángulo visual de un carácter;"θ = 2·atan(h/2d); la MIL-STD-1472F pedía al menos 16 minutos de arco desde la mayor distancia de lectura.";cap17
+Contraste con luz ambiente;CR = (Lon + Lr)/(Loff + Lr), con Lr = ρE/π: el sol suma la misma luminancia al símbolo y al fondo.;cap17
+Latencia de una etapa muestreada;Retrasa entre 0 y su periodo T: T/2 de media, T en el peor caso.;cap17
+Error de actitud por latencia;Si el avión gira a q y la imagen llega τ tarde, se desplaza q·τ.;cap17
+¿Qué es un HUD colimado?;Un visor que forma la imagen a distancia óptica infinita: los símbolos conformes no se separan del mundo al mover la cabeza.;cap17
+Visión sintética (SVS);"Imagen del terreno generada a partir de una base de datos y de la posición; un error de posición o de base de datos desplaza el terreno dibujado.";cap17
+ARINC 661;Separa el sistema de pantallas (CDS) de las aplicaciones (UA): un archivo de definición describe los controles y la UA solo envía datos y recibe sucesos.;cap17
+CS 25.1302;Requisito de CS-25 sobre sistemas y equipos instalados para uso de la tripulación: el diseño debe permitir usarlos y gestionar los errores.;cap17
+CS 25.1322;"Requisito de CS-25 sobre alertas a la tripulación: visuales, sonoras y táctiles; limita el uso del rojo y del ámbar a las alertas.";cap17
+Air Inter 148 y el FCU;El informe retuvo como hipótesis la confusión entre −3,3° de FPA y −3300 ft/min de V/S, que el FCU mostraba igual («-33»).;cap17

@@ -1,0 +1,54 @@
+{
+ "capitulo": 11,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E11.1",
+   "nombre": "Paridad mal calculada",
+   "sintoma": "Ningún mensaje válido",
+   "explicacion": "Divide el mensaje entero (112 bits) por el generador: el resto de un DF17 válido es 0."
+  },
+  {
+   "id": "E11.2",
+   "nombre": "Par CPR viejo o de otro avión",
+   "sintoma": "Posiciones a cientos de km",
+   "explicacion": "Agrupa por dirección OACI y exige menos de 10 s entre el mensaje par y el impar."
+  },
+  {
+   "id": "E11.3",
+   "nombre": "Zonas de longitud distintas",
+   "sintoma": "Longitud errónea en algunas latitudes",
+   "explicacion": "Si NL de las dos latitudes no coincide, espera otro par; usa NL de la latitud que devuelves."
+  },
+  {
+   "id": "E11.4",
+   "nombre": "Altitud sin quitar el bit Q",
+   "sintoma": "Altitudes absurdas o desplazadas 1000 ft",
+   "explicacion": "Quita el bit Q (8.º) y aplica h = 25·N − 1000 ft."
+  },
+  {
+   "id": "E11.5",
+   "nombre": "Velocidad sin restar 1",
+   "sintoma": "1 kt de error por componente",
+   "explicacion": "V = (1 − 2·signo)·(valor − 1)."
+  },
+  {
+   "id": "E11.6",
+   "nombre": "Ecuación del radar cambiada",
+   "sintoma": "Doblar la potencia dobla el alcance",
+   "explicacion": "Primario: R⁴ (raíz cuarta). Secundario: R² (raíz cuadrada)."
+  },
+  {
+   "id": "E11.7",
+   "nombre": "Índices de bits",
+   "sintoma": "Campos descolocados",
+   "explicacion": "Di si cuentas desde 0 o desde 1 y comprueba con los mensajes públicos."
+  },
+  {
+   "id": "E11.8",
+   "nombre": "Geometría de la MLAT",
+   "sintoma": "Errores de cientos de metros con buenos relojes",
+   "explicacion": "Estaciones apiñadas dan GDOP alta: rodea la zona a vigilar."
+  }
+ ]
+}

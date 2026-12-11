@@ -1,0 +1,14 @@
+Lazos anidados de un piloto automático;De dentro afuera: actitud (rápido), velocidad vertical o trayectoria, y altitud o rumbo (lento). Cada lazo exterior, varias veces más lento que el interior.;cap19
+¿Qué le hace un lazo de actitud al fugoide?;Lo convierte en polos reales: al fijar el cabeceo, el intercambio entre velocidad y altura deja de oscilar.;cap19
+Aproximación de Lanchester del fugoide;"ω = √2·g/V; amortiguamiento ≈ 1/(√2·L/D).";cap19
+¿Por qué hace falta el empuje automático al subir?;Porque subir saca energía de la velocidad: ½V² + g·h se conserva si el empuje solo iguala a la resistencia.;cap19
+Control por energía total (TECS);"El empuje gobierna la energía total (γ + V'/g); el timón reparte entre altura y velocidad.";cap19
+Modos V/S, ALT* y ALT;"Velocidad vertical seleccionada; captura de altitud; mantenimiento de altitud.";cap19
+¿Cuándo empieza la captura de altitud?;Cuando |Δh| = |h'|/kh, para que la orden kh·Δh no salte.;cap19
+Giro de régimen 1;3 °/s: dos minutos para 360°. Alabeo: tan φ = V·ω/g.;cap19
+Radio de giro;"R = V²/(g·tan φ); factor de carga n = 1/cos φ.";cap19
+Enderezada exponencial;h' = −(h − h₀)/τ con h₀ < 0: toca con velocidad −h₀/τ.;cap19
+Fail-passive (CS-AWO);Tras un fallo no hay desvío significativo de trayectoria ni de actitud, pero el aterrizaje no se completa en automático: el piloto toma el mando.;cap19
+Fail-operational (CS-AWO);Tras un fallo, la parte restante del sistema completa la aproximación, la enderezada y el aterrizaje.;cap19
+Lección del TK1951 (2009);"Un radioaltímetro que marcaba −8 ft llevó el empuje automático a RETARD en la aproximación; la tripulación no lo advirtió a tiempo.";cap19
+Lección del Asiana 214 (2013);"El empuje automático quedó en HOLD, modo en que no controla la velocidad; la NTSB citó la complejidad de los modos.";cap19

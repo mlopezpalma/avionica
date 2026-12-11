@@ -1,0 +1,111 @@
+{
+ "filas": [
+  {
+   "funcion": "Luces de lectura",
+   "condicion": "pérdida de todas las luces de lectura",
+   "clase": "menor",
+   "dal": "D",
+   "p_hora": 0.0009990006663334605,
+   "objetivo": null,
+   "fallo_unico": true,
+   "cumple": true
+  },
+  {
+   "funcion": "Registrador de datos",
+   "condicion": "pérdida del registro en vuelo",
+   "clase": "sin efecto",
+   "dal": "E",
+   "p_hora": 9.999000066662767e-05,
+   "objetivo": null,
+   "fallo_unico": true,
+   "cumple": true
+  },
+  {
+   "funcion": "Aviso de pérdida",
+   "condicion": "pérdida del aviso sin indicación",
+   "clase": "mayor",
+   "dal": "C",
+   "p_hora": 1.0195970800430665e-06,
+   "objetivo": 1e-05,
+   "fallo_unico": false,
+   "cumple": true
+  },
+  {
+   "funcion": "Aviso de pérdida",
+   "condicion": "aviso falso de pérdida en el despegue",
+   "clase": "peligrosa",
+   "dal": "B",
+   "p_hora": 1.2503062696289646e-08,
+   "objetivo": 1e-07,
+   "fallo_unico": false,
+   "cumple": true
+  },
+  {
+   "funcion": "Presentación de altitud",
+   "condicion": "pérdida de la altitud en un PFD",
+   "clase": "menor",
+   "dal": "D",
+   "p_hora": 9.999000066662767e-05,
+   "objetivo": null,
+   "fallo_unico": true,
+   "cumple": true
+  },
+  {
+   "funcion": "Presentación de altitud",
+   "condicion": "altitud errónea en los dos PFD sin aviso",
+   "clase": "catastrófica",
+   "dal": "A",
+   "p_hora": 1.0000028800583038e-06,
+   "objetivo": 1e-09,
+   "fallo_unico": false,
+   "cumple": false
+  },
+  {
+   "funcion": "Aumento de cabeceo",
+   "condicion": "orden de picado no mandada y repetida",
+   "clase": "mayor",
+   "dal": "C",
+   "p_hora": 4.999975000086199e-06,
+   "objetivo": 1e-05,
+   "fallo_unico": true,
+   "cumple": true
+  },
+  {
+   "funcion": "Control de cabeceo",
+   "condicion": "pérdida total del control de cabeceo",
+   "clase": "catastrófica",
+   "dal": "A",
+   "p_hora": 2.0000079370419144e-10,
+   "objetivo": 1e-09,
+   "fallo_unico": false,
+   "cumple": true
+  },
+  {
+   "funcion": "Radioaltímetro",
+   "condicion": "altura errónea en el enderezamiento automático",
+   "clase": "catastrófica",
+   "dal": "A",
+   "p_hora": 1.2499999924031613e-09,
+   "objetivo": 1e-09,
+   "fallo_unico": false,
+   "cumple": false
+  }
+ ],
+ "fdal": {
+  "Luces de lectura": "D",
+  "Registrador de datos": "E",
+  "Aviso de pérdida": "B",
+  "Presentación de altitud": "A",
+  "Aumento de cabeceo": "C",
+  "Control de cabeceo": "A",
+  "Radioaltímetro": "A"
+ },
+ "coste": {
+  "objetivos": 370,
+  "con_independencia": 115
+ },
+ "no_cumplen": [
+  "altitud errónea en los dos PFD sin aviso",
+  "altura errónea en el enderezamiento automático"
+ ]
+}

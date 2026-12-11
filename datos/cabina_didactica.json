@@ -1,0 +1,834 @@
+{
+ "descripcion": "Cabina didáctica de un bimotor de transporte con aviónica federada. Equipos, parámetros y tasas inventados para el ejercicio (del orden de magnitud de una cabina real, no copiados de ningún avión).",
+ "equipos": [
+  "ADC",
+  "IRS",
+  "GNSS",
+  "FMS",
+  "FCC",
+  "FADEC1",
+  "FADEC2",
+  "RA",
+  "MMR",
+  "TCAS",
+  "XPDR",
+  "DU1-PFD",
+  "DU2-ND",
+  "DU3-PFD",
+  "DU4-ND",
+  "DU5-EICAS",
+  "FWC"
+ ],
+ "emisores": [
+  {
+   "equipo": "ADC",
+   "parametros": [
+    {
+     "nombre": "altitud de presión",
+     "hz": 16,
+     "palabras": 1
+    },
+    {
+     "nombre": "altitud corregida",
+     "hz": 16,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad calibrada",
+     "hz": 16,
+     "palabras": 1
+    },
+    {
+     "nombre": "Mach",
+     "hz": 8,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad verdadera",
+     "hz": 8,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad vertical",
+     "hz": 16,
+     "palabras": 1
+    },
+    {
+     "nombre": "ángulo de ataque",
+     "hz": 16,
+     "palabras": 1
+    },
+    {
+     "nombre": "presión estática",
+     "hz": 8,
+     "palabras": 1
+    },
+    {
+     "nombre": "presión total",
+     "hz": 8,
+     "palabras": 1
+    },
+    {
+     "nombre": "temperatura total",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "temperatura estática",
+     "hz": 2,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "IRS",
+    "FMS",
+    "FCC",
+    "XPDR",
+    "TCAS",
+    "FADEC1",
+    "FADEC2",
+    "FWC",
+    "DU1-PFD",
+    "DU2-ND",
+    "DU3-PFD",
+    "DU4-ND"
+   ]
+  },
+  {
+   "equipo": "IRS",
+   "parametros": [
+    {
+     "nombre": "cabeceo",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "alabeo",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "rumbo verdadero",
+     "hz": 25,
+     "palabras": 1
+    },
+    {
+     "nombre": "rumbo magnético",
+     "hz": 25,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad angular p",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad angular q",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad angular r",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "aceleración x",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "aceleración y",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "aceleración z",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "ángulo de trayectoria",
+     "hz": 25,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad vertical inercial",
+     "hz": 50,
+     "palabras": 1
+    },
+    {
+     "nombre": "latitud",
+     "hz": 5,
+     "palabras": 2
+    },
+    {
+     "nombre": "longitud",
+     "hz": 5,
+     "palabras": 2
+    },
+    {
+     "nombre": "velocidad respecto al suelo",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "viento: velocidad",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "viento: dirección",
+     "hz": 5,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "FMS",
+    "FCC",
+    "TCAS",
+    "FWC",
+    "GNSS",
+    "DU1-PFD",
+    "DU2-ND",
+    "DU3-PFD",
+    "DU4-ND"
+   ]
+  },
+  {
+   "equipo": "GNSS",
+   "parametros": [
+    {
+     "nombre": "latitud",
+     "hz": 5,
+     "palabras": 2
+    },
+    {
+     "nombre": "longitud",
+     "hz": 5,
+     "palabras": 2
+    },
+    {
+     "nombre": "altitud geométrica",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "velocidad respecto al suelo",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "hora UTC",
+     "hz": 1,
+     "palabras": 1
+    },
+    {
+     "nombre": "límite de protección horizontal",
+     "hz": 1,
+     "palabras": 1
+    },
+    {
+     "nombre": "figura de mérito horizontal",
+     "hz": 1,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado de satélites",
+     "hz": 1,
+     "palabras": 12
+    }
+   ],
+   "receptores": [
+    "FMS",
+    "IRS",
+    "XPDR"
+   ]
+  },
+  {
+   "equipo": "FMS",
+   "parametros": [
+    {
+     "nombre": "dato de ruta 1",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 2",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 3",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 4",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 5",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 6",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 7",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 8",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 9",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 10",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 11",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 12",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 13",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 14",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 15",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 16",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 17",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 18",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 19",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 20",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 21",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 22",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 23",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 24",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 25",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 26",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 27",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 28",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 29",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "dato de ruta 30",
+     "hz": 5,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden de guiado 1",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden de guiado 2",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden de guiado 3",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden de guiado 4",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden de guiado 5",
+     "hz": 10,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "FCC",
+    "MMR",
+    "DU1-PFD",
+    "DU2-ND",
+    "DU3-PFD",
+    "DU4-ND"
+   ]
+  },
+  {
+   "equipo": "FCC",
+   "parametros": [
+    {
+     "nombre": "modo 1",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 2",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 3",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 4",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 5",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 6",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 7",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 8",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 9",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "modo 10",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden 1",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden 2",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden 3",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden 4",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden 5",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "orden 6",
+     "hz": 20,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "FADEC1",
+    "FADEC2",
+    "FWC",
+    "DU1-PFD",
+    "DU2-ND",
+    "DU3-PFD",
+    "DU4-ND"
+   ]
+  },
+  {
+   "equipo": "FADEC1",
+   "parametros": [
+    {
+     "nombre": "N1",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "N2",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "EGT",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "flujo de combustible",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "presión de aceite",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "temperatura de aceite",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "vibración",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "EPR",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 1",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 2",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 3",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 4",
+     "hz": 2,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "DU5-EICAS",
+    "FWC",
+    "FMS",
+    "FCC"
+   ]
+  },
+  {
+   "equipo": "FADEC2",
+   "parametros": [
+    {
+     "nombre": "N1",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "N2",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "EGT",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "flujo de combustible",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "presión de aceite",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "temperatura de aceite",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "vibración",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "EPR",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 1",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 2",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 3",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 4",
+     "hz": 2,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "DU5-EICAS",
+    "FWC",
+    "FMS",
+    "FCC"
+   ]
+  },
+  {
+   "equipo": "RA",
+   "parametros": [
+    {
+     "nombre": "altura radioeléctrica",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado",
+     "hz": 2,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "FCC",
+    "DU1-PFD",
+    "DU3-PFD",
+    "TCAS",
+    "FWC"
+   ]
+  },
+  {
+   "equipo": "MMR",
+   "parametros": [
+    {
+     "nombre": "desviación de localizador",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "desviación de senda",
+     "hz": 20,
+     "palabras": 1
+    },
+    {
+     "nombre": "marcación VOR",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "distancia DME",
+     "hz": 10,
+     "palabras": 1
+    },
+    {
+     "nombre": "frecuencia ILS",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "frecuencia VOR",
+     "hz": 2,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado",
+     "hz": 2,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "FMS",
+    "FCC",
+    "DU1-PFD",
+    "DU2-ND",
+    "DU3-PFD",
+    "DU4-ND"
+   ]
+  },
+  {
+   "equipo": "TCAS",
+   "parametros": [
+    {
+     "nombre": "intruso 1",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 2",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 3",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 4",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 5",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 6",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 7",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "intruso 8",
+     "hz": 1,
+     "palabras": 3
+    },
+    {
+     "nombre": "aviso de resolución",
+     "hz": 10,
+     "palabras": 2
+    }
+   ],
+   "receptores": [
+    "XPDR",
+    "FWC",
+    "DU1-PFD",
+    "DU2-ND",
+    "DU3-PFD",
+    "DU4-ND"
+   ]
+  },
+  {
+   "equipo": "XPDR",
+   "parametros": [
+    {
+     "nombre": "estado 1",
+     "hz": 1,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 2",
+     "hz": 1,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 3",
+     "hz": 1,
+     "palabras": 1
+    },
+    {
+     "nombre": "estado 4",
+     "hz": 1,
+     "palabras": 1
+    }
+   ],
+   "receptores": [
+    "TCAS",
+    "FWC"
+   ]
+  }
+ ],
+ "afdx": {
+  "redes": 2,
+  "velocidad_bit_s": 100000000
+ }
+}

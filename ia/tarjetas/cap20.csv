@@ -1,0 +1,15 @@
+FDR;Registrador de datos de vuelo: graba parámetros del avión en una memoria protegida contra el impacto.;cap20
+CVR;Registrador de voz de cabina: graba el audio de los micrófonos y de la tripulación.;cap20
+CVR de 25 h (UE);Obligatorio en aviones de más de 27 000 kg con primer certificado de aeronavegabilidad desde el 1-1-2021 (CAT.IDE.A.185).;cap20
+Baliza submarina de 90 días;Desde el 16-6-2018, la baliza de los registradores debe transmitir al menos 90 días (Reglamento (UE) 2015/2338).;cap20
+QAR;Registrador de acceso rápido: copia de los datos para el seguimiento de vuelos, sin protección contra impacto.;cap20
+FDM o FOQA;"Programa que analiza los datos de todos los vuelos para encontrar excedencias y tendencias; no punitivo.";cap20
+Excedencia;Tramo en que un parámetro cruza un umbral durante al menos un tiempo de persistencia, dentro de una fase de vuelo.;cap20
+Persistencia;"Número mínimo de muestras seguidas fuera de umbral para declarar un suceso; filtra el ruido.";cap20
+Falsas alarmas por hora con persistencia k;≈ fs·3600·(1 − q)·qᵏ, con q la probabilidad de cruce por muestra y ruido independiente.;cap20
+Muestras en un suceso de duración d;floor(d·fs) o floor(d·fs) + 1, según la fase del muestreo.;cap20
+MTBUR;Horas de funcionamiento dividido por retiradas no programadas del equipo.;cap20
+MTBF;Horas de funcionamiento dividido por fallos confirmados en taller.;cap20
+No fault found;Fracción de retiradas en las que el taller no encuentra fallo: 1 − confirmados/retiradas.;cap20
+Mantenimiento centralizado;Un computador recoge los mensajes de autodiagnóstico (BITE) de los equipos, los correlaciona y los presenta o envía a tierra.;cap20
+Criterio de aproximación estabilizada (FSF);"Estable a 1000 ft en IMC y 500 ft en VMC; entre VREF y VREF + 20 kt; descenso no mayor de 1000 ft/min.";cap20

@@ -1,0 +1,13 @@
+ARINC 653;Interfaz de los sistemas operativos de aviónica modular: particiones con aislamiento espacial y temporal (parte 1 en el suplemento 6, 2024).;cap15
+Partición espacial;"Una aplicación no puede escribir en la memoria ni en los dispositivos de otra; lo impone la unidad de gestión de memoria.";cap15
+Partición temporal;Cada partición corre solo en sus ventanas de un plan fijo que se repite cada marco mayor.;cap15
+Marco mayor;"Mínimo común múltiplo de los periodos de las particiones; el plan se repite con él.";cap15
+Peor latencia de una partición;El mayor hueco entre sus ventanas más el tiempo de cálculo repartido en ventanas.;cap15
+DO-178C;Guía de software de a bordo de RTCA (2011, ED-12C): objetivos por nivel de software A a E.;cap15
+Cobertura estructural por nivel (DO-178C);"A: MC/DC; B: decisión; C: sentencias; además de las de los niveles inferiores.";cap15
+MC/DC;Cada condición toma ambos valores, la decisión también, y cada condición cambia el resultado sola con las demás fijas.;cap15
+Casos mínimos para MC/DC;n + 1 para n condiciones (causa única), frente a 2ⁿ de la prueba exhaustiva.;cap15
+¿Qué revela un hueco de cobertura?;Un requisito sin prueba, un requisito que falta, código muerto o código desactivado.;cap15
+DO-330;Cualificación de herramientas de software (ED-215).;cap15
+DO-333;Suplemento de métodos formales de DO-178C (ED-216).;cap15
+AD 2015-09-07 (787);Los controladores de generador perdían toda la corriente alterna tras 248 días encendidos por un contador que desbordaba.;cap15

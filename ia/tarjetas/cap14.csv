@@ -1,0 +1,13 @@
+AFDX;ARINC 664 parte 7: Ethernet conmutada full-duplex a 100 Mbit/s con enlaces virtuales y dos redes, A y B.;cap14
+Enlace virtual (VL);Canal lógico de un emisor a uno o varios receptores, con BAG y Lmax fijos y ruta estática en los conmutadores.;cap14
+BAG;"Bandwidth allocation gap: separación mínima entre tramas de un enlace virtual; potencia de 2 entre 1 y 128 ms.";cap14
+Lmax;Tamaño máximo de trama de un enlace virtual: de 64 a 1518 bytes (carga útil AFDX de 1 a 1471).;cap14
+Ancho de banda de un VL;(Lmax + 20)·8/BAG bit/s, contando preámbulo y hueco.;cap14
+Cota de jitter de un sistema final;40 µs + Σ(20 + Lmax)·8/Nbw ≤ 500 µs.;cap14
+Curva de llegada de un VL;b + r·t: una trama de ráfaga y tasa Lmax/BAG.;cap14
+Cota de retardo de un puerto FIFO;T + Σb/R si la suma de tasas es menor que R (cálculo de red).;cap14
+¿Por qué crece la ráfaga en cada salto?;Tras un retardo D, el flujo puede llegar agrupado: b' = b + r·D.;cap14
+Redes A y B;"Llevan las mismas tramas; el receptor se queda con la primera válida según el número de secuencia.";cap14
+TTEthernet;SAE AS6802 (2011): Ethernet con tráfico disparado por tiempo y reloj sincronizado tolerante a fallos.;cap14
+AD 2020-06-14 (787);Apagar y encender el avión al menos cada 51 días: el monitor de datos rancios del sistema común se perdía.;cap14
+¿Simulación o análisis para certificar latencias?;Análisis: la simulación solo da casos que ocurren, no el peor posible.;cap14

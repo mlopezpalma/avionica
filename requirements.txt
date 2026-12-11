@@ -1,0 +1,7 @@
+matplotlib==3.10.9
+numpy==2.2.6
+pillow
+pytest==9.2.0
+scipy==1.15.3
+# opcional, solo para el laboratorio 2 en ~/.venvs/libro021 (el montaje lee datos/02_vuelo_*.csv)
+jsbsim==1.3.3

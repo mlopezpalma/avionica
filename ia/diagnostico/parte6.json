@@ -1,0 +1,151 @@
+{
+ "parte": 6,
+ "titulo": "Nuevas fronteras (capítulos 21 a 24)",
+ "instrucciones": "Contesta sin calculadora ni IA: es para situarte, no para calificar. Unos 15 minutos.",
+ "umbrales": {
+  "refuerzo": [
+   0,
+   5
+  ],
+  "estandar": [
+   6,
+   8
+  ],
+  "ampliacion": [
+   9,
+   10
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "p6-01",
+   "tema": "física",
+   "pregunta": "Un rotor da el empuje T acelerando aire. Si la densidad baja a la mitad y T no cambia, la potencia ideal:",
+   "opciones": [
+    "no cambia",
+    "se multiplica por √2",
+    "se duplica",
+    "se reduce a la mitad"
+   ],
+   "clave": 1,
+   "explicacion": "P = T^(3/2)/√(2ρA): con ρ/2 sube √2 veces."
+  },
+  {
+   "id": "p6-02",
+   "tema": "cinemática",
+   "pregunta": "Dos aeronaves se acercan de frente a 50 y 10 m/s. ¿Velocidad de cierre?",
+   "opciones": [
+    "40 m/s",
+    "50 m/s",
+    "60 m/s",
+    "500 m/s"
+   ],
+   "clave": 2,
+   "explicacion": "Se suman: 60 m/s."
+  },
+  {
+   "id": "p6-03",
+   "tema": "geometría",
+   "pregunta": "¿Qué ángulo subtiende un objeto de 1 m a 1 km?",
+   "opciones": [
+    "1 rad",
+    "1 mrad",
+    "1°",
+    "1 µrad"
+   ],
+   "clave": 1,
+   "explicacion": "1/1000 = 1 mrad, unos 3,4 minutos de arco."
+  },
+  {
+   "id": "p6-04",
+   "tema": "binario",
+   "pregunta": "Una trama tiene 40 bytes. ¿Cuántos bits ocupa en un puerto serie 8N1?",
+   "opciones": [
+    "320",
+    "360",
+    "400",
+    "480"
+   ],
+   "clave": 2,
+   "explicacion": "Cada byte lleva bit de inicio y de parada: 10 bits por byte."
+  },
+  {
+   "id": "p6-05",
+   "tema": "probabilidad",
+   "pregunta": "Un suceso raro tiene media 0,01 en un periodo (Poisson). ¿Probabilidad de que no ocurra?",
+   "opciones": [
+    "0,99 aprox.",
+    "0,01",
+    "0,5",
+    "e"
+   ],
+   "clave": 0,
+   "explicacion": "e^(−0,01) ≈ 0,990."
+  },
+  {
+   "id": "p6-06",
+   "tema": "estadística",
+   "pregunta": "Haces 3000 pruebas independientes sin ningún fallo. ¿Qué tasa de fallo puedes descartar al 95 %?",
+   "opciones": [
+    "más de 10⁻²",
+    "más de 10⁻³ aprox.",
+    "más de 10⁻⁶",
+    "ninguna"
+   ],
+   "clave": 1,
+   "explicacion": "Regla del tres: p ≤ 3/n = 10⁻³."
+  },
+  {
+   "id": "p6-07",
+   "tema": "señales",
+   "pregunta": "La luz recorre en 1 ns aproximadamente:",
+   "opciones": [
+    "3 mm",
+    "30 cm",
+    "30 m",
+    "300 m"
+   ],
+   "clave": 1,
+   "explicacion": "3 × 10⁸ m/s · 10⁻⁹ s = 0,3 m."
+  },
+  {
+   "id": "p6-08",
+   "tema": "seguridad",
+   "pregunta": "¿Qué es una suma de control CRC?",
+   "opciones": [
+    "un cifrado",
+    "una firma",
+    "un código que detecta errores accidentales",
+    "una contraseña"
+   ],
+   "clave": 2,
+   "explicacion": "Detecta errores de transmisión, pero no protege de quien la recalcula."
+  },
+  {
+   "id": "p6-09",
+   "tema": "energía",
+   "pregunta": "Una batería de 100 Wh alimenta 500 W. ¿Cuánto dura, entera?",
+   "opciones": [
+    "5 min",
+    "12 min",
+    "20 min",
+    "50 min"
+   ],
+   "clave": 1,
+   "explicacion": "100/500 h = 0,2 h = 12 min."
+  },
+  {
+   "id": "p6-10",
+   "tema": "python",
+   "pregunta": "¿Qué devuelve (b'\\x01\\x00\\x00').rstrip(b'\\x00')?",
+   "opciones": [
+    "b''",
+    "b'\\x01'",
+    "b'\\x00\\x00'",
+    "error"
+   ],
+   "clave": 1,
+   "explicacion": "Quita los ceros del final: queda b'\\x01'. Es lo que hace MAVLink 2 con la carga."
+  }
+ ]
+}

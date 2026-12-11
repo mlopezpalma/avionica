@@ -1,0 +1,12 @@
+¿De qué dos palabras viene «aviónica»?;"Aviation electronics; el término se atribuye a Philip J. Klass (1949).";cap01
+¿Qué es una LRU?;Line replaceable unit: equipo que se cambia en línea, en la rampa, sin abrirlo.;cap01
+Arquitectura federada;Un equipo por función, con su procesador y sus interfaces, unidos por buses punto a punto.;cap01
+Aviónica modular integrada (IMA);"Varias funciones comparten procesadores y red; cada una vive en una partición protegida en espacio y tiempo.";cap01
+Velocidades de ARINC 429;"12,5 kbit/s (baja) y 100 kbit/s (alta); un emisor y hasta 20 receptores por par.";cap01
+¿Por qué 36 y no 32 bits por palabra 429?;Hay al menos 4 tiempos de bit nulos entre palabras.;cap01
+Objetivo de una condición catastrófica (CS-25);Extremadamente improbable: del orden de 10⁻⁹ por hora de vuelo o menos, y nunca por un fallo único.;cap01
+¿De dónde sale 10⁻⁹?;10⁻⁶ accidentes graves por hora × 10 % por sistemas = 10⁻⁷, repartido entre unas 100 condiciones catastróficas.;cap01
+DAL A a E;Catastrófica A, peligrosa B, mayor C, menor D, sin efecto E.;cap01
+Factor beta;Fracción de la tasa de fallo que es de causa común y tumba todos los canales a la vez.;cap01
+CNS;Comunicación, navegación y vigilancia (surveillance).;cap01
+AFDX;ARINC 664 parte 7: Ethernet conmutada full-duplex y determinista, con dos redes A y B.;cap01

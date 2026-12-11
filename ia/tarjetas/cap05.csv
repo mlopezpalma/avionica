@@ -1,0 +1,14 @@
+¿Qué mide la sonda pitot?;La presión total (de remanso) pt = ps + qc.;cap05
+¿Qué mide la toma estática?;La presión estática ps del aire en reposo relativo, en un punto del fuselaje elegido para que el flujo la altere poco.;cap05
+Altitud de presión;La altitud de la atmósfera estándar cuya presión es la ps medida.;cap05
+CAS;Velocidad calibrada: la que daría la qc medida en ISA al nivel del mar.;cap05
+TAS;Velocidad verdadera respecto al aire: M·√(γRT).;cap05
+EAS;"Velocidad equivalente: TAS·√(ρ/ρ0); da la misma presión dinámica ½ρV².";cap05
+Mach a partir de presiones;qc/ps = (1 + 0,2·M²)^3,5 − 1 en subsónico.;cap05
+TAT y SAT;"La sonda mide la temperatura total; la estática es SAT = TAT/(1 + 0,2·r·M²).";cap05
+Atmósfera estándar al nivel del mar;"15 °C, 1013,25 hPa, 1,225 kg/m³; la temperatura baja 6,5 K por km hasta 11 km.";cap05
+Sensibilidad del altímetro cerca del suelo;Unos 8,3 m (27 ft) por hPa.;cap05
+Pitot con toma y drenaje obstruidos;El anemómetro se comporta como un altímetro: la CAS indicada sube al subir.;cap05
+Estáticas tapadas;"Altímetro congelado o retrasado; la CAS indicada baja en ascenso y sube en descenso.";cap05
+AF447 (2009);"Hielo en las sondas pitot: velocidades incoherentes durante menos de un minuto; el avión entró en pérdida a FL350 (BEA, 2012).";cap05
+Aeroperú 603 (1996);"Cinta adhesiva en las tomas estáticas tras pulir el avión; el NTSB recomendó cubiertas visibles con banderolas (A-96-141).";cap05

@@ -1,0 +1,18 @@
+{
+ "descripcion": "LRU INVENTADA para el laboratorio 16: un módulo de procesado con FPGA. Potencias, resistencias térmicas, tasas de fallo de referencia (fallos por 10⁶ h a 40 °C) y energías de activación son SUPUESTAS, del orden de las que se usan en predicciones de fiabilidad, pero no salen de ninguna hoja de datos ni de ningún manual.",
+ "t_ref": 40,
+ "componentes": [
+  {"nombre": "procesador", "potencia": 12.0, "theta": 2.0, "lam_ref": 2.0, "ea": 0.7},
+  {"nombre": "FPGA", "potencia": 8.0, "theta": 2.5, "lam_ref": 1.5, "ea": 0.7},
+  {"nombre": "memoria", "potencia": 3.0, "theta": 4.0, "lam_ref": 1.0, "ea": 0.6},
+  {"nombre": "convertidor CC/CC", "potencia": 6.0, "theta": 1.5, "lam_ref": 3.0, "ea": 0.5},
+  {"nombre": "E/S ARINC 429", "potencia": 4.0, "theta": 3.0, "lam_ref": 1.2, "ea": 0.6},
+  {"nombre": "condensadores", "potencia": 0.5, "theta": 10.0, "lam_ref": 2.0, "ea": 0.9},
+  {"nombre": "conectores y resto", "potencia": 0.0, "theta": 0.0, "lam_ref": 1.5, "ea": 0.3}
+ ],
+ "refrigeracion": {"t_entrada": 40, "caudal_m3_h": 20},
+ "alimentacion": {"potencia_entrada": 40.0, "corte_s": 0.05, "v_min_convertidor": 16.0, "rendimiento": 0.85},
+ "seu": {"flujo_cm2_h": 5000, "sigma_cm2_bit": 1e-14, "bits": 50000000},
+ "vibracion": {"fn": 200, "q": 10, "psd": 0.04},
+ "flota": {"aviones": 50, "lru_por_avion": 2, "horas_anio": 3000, "dias_reparacion": 30}
+}

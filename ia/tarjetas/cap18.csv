@@ -1,0 +1,13 @@
+¿Qué es un mando reversible?;Aquel en que las fuerzas aerodinámicas sobre la superficie vuelven a la palanca: el piloto las siente. Los mandos mecánicos sin servo lo son.;cap18
+¿Qué es fly-by-wire?;Mandos en que la palanca envía una señal eléctrica a unos computadores, que deciden el movimiento de las superficies según una ley de control.;cap18
+Margen estático;−Cmα/CLα: distancia del centro de gravedad al punto neutro, en cuerdas. Positivo, estable con mandos fijos.;cap18
+Estabilidad relajada;"Centro de gravedad cerca o detrás del punto neutro; la estabilidad la pone la ley de mando.";cap18
+Tiempo en doblar amplitud;ln 2 / s, con s el polo real positivo del modo divergente.;cap18
+¿Cuándo satura en velocidad un actuador?;Con una orden A·sen(ωt), cuando A·ω supera su velocidad máxima R: ω > R/A.;cap18
+PIO;Oscilación inducida por el piloto: el lazo piloto-avión oscila, a menudo por retraso de fase o límites de velocidad de los actuadores.;cap18
+Selección del valor medio;De tres canales, se toma el del medio: un canal con un fallo cualquiera no pasa.;cap18
+Protección de alfa;La ley limita la orden de cabeceo para no pasar de un ángulo de ataque máximo, aunque el piloto tire a fondo.;cap18
+QF72 (2008);A330: picos de datos de un ADIRU y una limitación del algoritmo de los computadores de mando dieron dos picados no ordenados (ATSB, 2011).;cap18
+MCAS del 737 MAX;"Función de aumento de mando que dependía de un solo sensor de ángulo de ataque; implicada en los accidentes de 2018 y 2019.";cap18
+Leyes de un fly-by-wire de Airbus;Se suelen describir como normal (con protecciones), alternativa (protecciones reducidas) y directa (timón proporcional a la palanca).;cap18
+CS 25.671 y 25.672;Requisitos de CS-25 sobre sistemas de mando en general y sobre sistemas de aumento de estabilidad y mandos automáticos y asistidos.;cap18

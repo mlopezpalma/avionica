@@ -1,0 +1,54 @@
+{
+ "capitulo": 22,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {
+   "id": "E22.1",
+   "nombre": "Confundir seguridad operacional y protección",
+   "sintoma": "Dar una probabilidad por hora de vuelo a un ataque",
+   "explicacion": "DO-326B/ED-202B trata la interacción electrónica intencionada no autorizada: el atacante no sigue una tasa de fallo; se evalúa la amenaza y su potencial de ataque, no una λ."
+  },
+  {
+   "id": "E22.2",
+   "nombre": "Citar versiones viejas de las normas",
+   "sintoma": "DO-326A/ED-202A como vigentes",
+   "explicacion": "Las vigentes son DO-326B/ED-202B (2024); DO-356A/ED-203A y DO-355A/ED-204A; Part-IS por los Reglamentos (UE) 2022/1645 y 2023/203."
+  },
+  {
+   "id": "E22.3",
+   "nombre": "Creer que ADS-B se puede firmar «sin más»",
+   "sintoma": "Proponer añadir una firma ECDSA de 64 bytes en cada mensaje",
+   "explicacion": "Cada squitter lleva 56 bits útiles: una firma de 512 bits son 10 mensajes más, y el canal de 1090 MHz ya se satura."
+  },
+  {
+   "id": "E22.4",
+   "nombre": "Olvidar las colisiones de un canal sin coordinación",
+   "sintoma": "Ocupación del 22 % = el 78 % de los mensajes llega",
+   "explicacion": "Con emisiones de Poisson (ALOHA puro) la probabilidad de no solaparse es e^(−2G), no 1 − G."
+  },
+  {
+   "id": "E22.5",
+   "nombre": "Sesgo de la inercial ignorado en la prueba de suplantación",
+   "sintoma": "Afirmar que la inercial detecta cualquier suplantación de GNSS",
+   "explicacion": "Si el suplantador arrastra con a ≤ k·σb, su deriva se esconde en la de la inercial."
+  },
+  {
+   "id": "E22.6",
+   "nombre": "Umbral bajo sin mirar las falsas alarmas",
+   "sintoma": "Bajar k de 5 a 3 «para detectar antes»",
+   "explicacion": "Con k = 3 el laboratorio da un tercio de vuelos con falsa alarma: una alarma que salta sin motivo se acaba ignorando."
+  },
+  {
+   "id": "E22.7",
+   "nombre": "TDOA con un receptor",
+   "sintoma": "Verificar la posición de un ADS-B con la potencia recibida en una antena",
+   "explicacion": "Hacen falta al menos cuatro receptores sincronizados para tres diferencias de tiempo; 1 ns son 0,3 m."
+  },
+  {
+   "id": "E22.8",
+   "nombre": "Seguridad por oscuridad",
+   "sintoma": "«Nadie conoce el protocolo del bus de mantenimiento»",
+   "explicacion": "Los protocolos se publican, se filtran o se deducen; la protección debe valer aunque el atacante conozca el diseño."
+  }
+ ]
+}

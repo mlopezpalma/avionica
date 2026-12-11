@@ -1,0 +1,12 @@
+SC-VTOL-01;Condición especial de EASA (2019) para aeronaves VTOL pequeñas que llevan personas.;cap23
+Potencia ideal por empuje;P/T = √(DL/2ρ): sube con la carga de disco y al bajar la densidad.;cap23
+Potencia de crucero;P = W·V/(L/D·η).;cap23
+Energía por kilómetro en crucero;W/(L/D·η): no depende de la velocidad si L/D no cambia.;cap23
+Propulsión distribuida;Muchos rotores: se pierde la función si fallan más de los que el control compensa (k de n).;cap23
+Suelo de causa común;β·λ por hora, independiente del número de rotores.;cap23
+Regla del tres;Con n casos independientes sin fallo, p ≤ 3/n al 95 % de confianza.;cap23
+¿Cuántas pruebas para 10⁻⁹?;Unos 3 × 10⁹ casos independientes sin fallo: inalcanzable solo con ensayo.;cap23
+EASA AI Roadmap 2.0;Plan de EASA (2023) para certificar IA, con niveles 1 (asistencia), 2 (colaboración) y 3 (autonomía).;cap23
+ARP6983 / ED-324;Norma de proceso de SAE G-34 y EUROCAE WG-114 para productos con aprendizaje automático, en preparación.;cap23
+Common Project One;Reglamento de Ejecución (UE) 2021/116: funcionalidades ATM que se despliegan de forma sincronizada en Europa.;cap23
+Piloto único;El problema es la incapacitación: pérdida = λ de incapacitación × probabilidad de fallo del respaldo.;cap23

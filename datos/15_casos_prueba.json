@@ -1,0 +1,19 @@
+{
+ "descripcion": "Requisitos y casos de prueba INVENTADOS de una función didáctica que acepta o rechaza una muestra de ángulo de ataque. Falta a propósito la prueba de un requisito.",
+ "condiciones": ["ssm_normal", "paridad_ok", "salto_pequeno", "confirmado"],
+ "requisitos": [
+  {"id": "REQ-01", "texto": "La función rechazará la muestra si su SSM no indica operación normal."},
+  {"id": "REQ-02", "texto": "La función rechazará la muestra si su paridad es incorrecta."},
+  {"id": "REQ-03", "texto": "La función aceptará una muestra válida cuyo salto respecto a la anterior sea pequeño."},
+  {"id": "REQ-04", "texto": "La función aceptará una muestra válida con salto grande si otra fuente independiente la confirma."},
+  {"id": "REQ-05", "texto": "La función rechazará una muestra válida con salto grande que ninguna otra fuente confirma."}
+ ],
+ "casos": [
+  {"id": "PR-01", "requisito": "REQ-03", "entradas": [1, 1, 1, 0], "esperado": 1},
+  {"id": "PR-02", "requisito": "REQ-01", "entradas": [0, 1, 1, 0], "esperado": 0},
+  {"id": "PR-03", "requisito": "REQ-02", "entradas": [1, 0, 1, 0], "esperado": 0},
+  {"id": "PR-04", "requisito": "REQ-05", "entradas": [1, 1, 0, 0], "esperado": 0},
+  {"id": "PR-05", "requisito": "REQ-03", "entradas": [1, 1, 1, 1], "esperado": 1}
+ ],
+ "caso_nuevo": {"id": "PR-06", "requisito": "REQ-04", "entradas": [1, 1, 0, 1], "esperado": 1}
+}

@@ -1,0 +1,45 @@
+{
+ "descripcion": "Funciones, condiciones de fallo y arquitecturas INVENTADAS de un bimotor de transporte didáctico. Las tasas de fallo, las fracciones de causa común y los tiempos de reacción son hipotéticos; la clasificación es una simplificación didáctica de AMC 25.1309.",
+ "t_vuelo_h": 2.0,
+ "funciones": [
+  {"nombre": "Luces de lectura", "condiciones": [
+   {"descripcion": "pérdida de todas las luces de lectura",
+    "efectos": {"ocupantes": "molestias"},
+    "arquitectura": {"canales": 1, "lam": 1e-3}}]},
+  {"nombre": "Registrador de datos", "condiciones": [
+   {"descripcion": "pérdida del registro en vuelo",
+    "efectos": {},
+    "arquitectura": {"canales": 1, "lam": 1e-4}}]},
+  {"nombre": "Aviso de pérdida", "condiciones": [
+   {"descripcion": "pérdida del aviso sin indicación",
+    "efectos": {"margenes": "significativo", "tripulacion": "significativa"},
+    "arquitectura": {"canales": 2, "lam": 1e-4, "beta": 0.01}},
+   {"descripcion": "aviso falso de pérdida en el despegue",
+    "efectos": {"margenes": "grande", "tripulacion": "excesiva"},
+    "arquitectura": {"canales": 2, "lam": 5e-5, "beta": 0.01,
+                     "exposicion_h": 0.05}}]},
+  {"nombre": "Presentación de altitud", "condiciones": [
+   {"descripcion": "pérdida de la altitud en un PFD",
+    "efectos": {"margenes": "ligero", "tripulacion": "ligera"},
+    "arquitectura": {"canales": 1, "lam": 1e-4}},
+   {"descripcion": "altitud errónea en los dos PFD sin aviso",
+    "efectos": {"margenes": "perdida", "ocupantes": "muertes"},
+    "arquitectura": {"canales": 3, "lam": 1e-4, "beta": 0.01}}]},
+  {"nombre": "Aumento de cabeceo", "condiciones": [
+   {"descripcion": "orden de picado no mandada y repetida",
+    "efectos": {"margenes": "significativo", "tripulacion": "significativa"},
+    "reaccion": {"supuesto_s": 4, "disponible_s": 10,
+                 "sin_reaccion": {"margenes": "perdida",
+                                  "ocupantes": "muertes"}},
+    "arquitectura": {"canales": 1, "lam": 5e-6}}]},
+  {"nombre": "Control de cabeceo", "condiciones": [
+   {"descripcion": "pérdida total del control de cabeceo",
+    "efectos": {"margenes": "perdida", "ocupantes": "muertes"},
+    "arquitectura": {"canales": 4, "lam": 1e-4, "beta": 2e-6}}]},
+  {"nombre": "Radioaltímetro", "condiciones": [
+   {"descripcion": "altura errónea en el enderezamiento automático",
+    "efectos": {"margenes": "perdida", "ocupantes": "muertes"},
+    "arquitectura": {"canales": 3, "lam": 5e-5, "beta": 0.001,
+                     "exposicion_h": 0.05}}]}
+ ]
+}
